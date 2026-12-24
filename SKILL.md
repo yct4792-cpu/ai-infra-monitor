@@ -33,7 +33,7 @@ A scheduled check posts "PUBLISH-NEEDED ai-infra-monitor: <date>" to the main ch
 ## Edition schema (keys used by the page)
 id, date, edition{en,zh}, headline{}, summary{}, disclaimer{}, kpis[{label{},value,note{},src,url,date}],
 sectors[{id,name{},momentum,trend,view:true,summary{},drivers[{}],risks[{}],bottleneck{}}] (ids: demand, compute, memory, network, power, grid, datacenter, cooling, space),
-companies[{t,name,sector,role{},stance,score,fact{},fact_view(bool),src,url,date, ytd(number|absent), ytd_src{src,url,date}}],
+companies[{t,name,sector,role{},stance,score,fact{},fact_view(bool),src,url,date, ytd(number|absent), ytd_src{src,url,date}, q{y,g}}] — q = quote symbols for the Yahoo Finance and Google Finance buttons in the company pop-up: y is the Yahoo symbol (NVDA, 000660.KS, ENR.DE, SU.PA), g is Google's SYMBOL:EXCHANGE (NVDA:NASDAQ, GEV:NYSE, 000660:KRX, ENR:ETR, SU:EPA). Required for every listed company (build fails without it); private companies have "(private)" in name and no q. Check the exchange when adding a company. Both sites refuse to show inside an iframe, so the buttons open the browser.
 news[{sector,date,title{},body{},src,url}], map[{name,owner,lat,lon,mw_now,mw_plan,year,type(campus|power|space|hub),note{},src,url,date,loc_approx,lp(label side: null|l|b|t)}],
 charts.capex[{label,value,range,note{},src,url,date}], changes[{}], watch[{}], open_questions[{}], sources[{name,url,date}].
 

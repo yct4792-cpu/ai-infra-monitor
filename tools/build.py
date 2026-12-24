@@ -20,6 +20,7 @@ for s in latest['sectors']:
 for c in latest['companies']:
     if c['sector'] not in secids: err.append('bad sector '+c['t'])
     if c['stance'] not in ('Leader','Growing','Potential boom','Watch','Risk'): err.append('bad stance '+c['t'])
+    if not c.get('q') and '(private)' not in c['name']: err.append('listed company without q (Yahoo/Google symbols): '+c['t'])
     bil(c['role'],c['t']+'.role');bil(c['fact'],c['t']+'.fact')
     if not c.get('fact_view') and not c.get('url'): err.append('fact without source: '+c['t'])
     if c.get('ytd') is not None and not (c.get('ytd_src') or {}).get('url'): err.append('ytd without source: '+c['t'])

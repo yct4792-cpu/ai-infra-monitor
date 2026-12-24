@@ -92,6 +92,7 @@ nav button.on{color:var(--navon)}nav button.on span.ic{filter:drop-shadow(0 0 6p
 :root[data-th=light] .view{color:#6d28d9;border-color:#c4b5fd}
 :root[data-th=light] #modal{background:rgba(15,23,42,.45)}
 :root[data-th=light] nav button.on span.ic{filter:none}
+.qbtns{display:flex;gap:8px;margin:6px 0 4px;flex-wrap:wrap}.qbtn{flex:1;min-width:130px;text-align:center;padding:11px 10px;border-radius:12px;font-weight:700;text-decoration:none;font-size:14px}.yq{background:#6001d2;color:#fff}.gq{background:#1a73e8;color:#fff}
 .hbtn{border:1px solid var(--line);background:var(--card2);color:var(--tx);border-radius:20px;padding:5px 10px;font-size:15px}
 </style>
 </head>
@@ -144,7 +145,7 @@ src:["Source","来源"],read:["Read the source","阅读原文"],view:["view","�
 oneP:["Lines build up as daily editions are added.","每日新增版本后走势线会逐渐成形。"],fact:["Key fact","关键事实"],role:["Role","角色"],
 Heating:["Heating","升温"],Steady:["Steady","平稳"],Cooling:["Cooling","降温"],
 Leader:["Leader","龙头"],Growing:["Growing","成长"],"Potential boom":["Potential boom","潜力爆发"],Watch:["Watch","观察"],Risk:["Risk","风险"],
-asof:["as of","截至"],noYtd:["No dated 2026 return found","未找到注明日期的2026年涨跌幅"],
+asof:["as of","截至"],quotes:["Quotes and charts","行情与图表"],ext:["Opens in your browser: these sites don't allow showing inside the app.","在浏览器中打开：这些网站不允许在应用内显示。"],priv:["Private company: no stock quote.","非上市公司：无股票行情。"],noYtd:["No dated 2026 return found","未找到注明日期的2026年涨跌幅"],
 foot:["Research only, not financial advice. Built from public sources; scores are Claude's view.","仅供研究，不构成投资建议。基于公开来源；评分为Claude观点。"]
 };
 function u(k){var v=UI[k];return v?(LANG==='zh'?v[1]:v[0]):k}
@@ -296,7 +297,10 @@ function showCo(tk){var c=D.companies.filter(function(x){return x.t===tk})[0];if
  '<div style="margin:10px 0">'+stChip(c.stance)+' <span class="chip" style="background:var(--card2)">'+u('score')+' '+c.score+'</span> <span class="view">'+u('view')+'</span></div>'+
  '<div class="box" style="--c:'+col(c.sector)+'"><b>'+u('role')+'</b>'+esc(t(c.role))+'</div><div class="box" style="--c:#7dd3fc;margin-top:8px"><b>'+u('fact')+(c.fact_view?' <span class="view">'+u('view')+'</span>':'')+'</b>'+esc(t(c.fact))+'<div>'+srcLine(c)+'</div></div>'+
  '<div class="box" style="--c:var(--up);margin-top:8px"><b>'+u('ytd')+'</b>'+(c.ytd!=null?ytdTxt(c)+' <span class="tiny">'+u('asof')+' '+esc(c.ytd_src.date)+'</span><div>'+srcLine(c.ytd_src)+'</div>':'<span class="tiny">'+u('noYtd')+'</span>')+'</div>'+
- (hist?'<div class="tiny" style="margin-top:8px">'+u('score')+': '+esc(hist)+'</div>':''))}
+ quoteBox(c)+(hist?'<div class="tiny" style="margin-top:8px">'+u('score')+': '+esc(hist)+'</div>':''))}
+function quoteBox(c){if(!c.q)return '<div class="tiny" style="margin-top:10px">'+u('priv')+'</div>';
+ var y='https://finance.yahoo.com/quote/'+encodeURIComponent(c.q.y),g='https://www.google.com/finance/quote/'+encodeURIComponent(c.q.g).replace('%3A',':');
+ return '<div style="margin-top:12px"><b class="small">📈 '+u('quotes')+'</b><div class="qbtns"><a class="qbtn yq" href="'+esc(y)+'" target="_blank" rel="noopener">Yahoo Finance ↗</a><a class="qbtn gq" href="'+esc(g)+'" target="_blank" rel="noopener">Google Finance ↗</a></div><div class="tiny">'+u('ext')+'</div></div>'}
 function showNews(i){var n=D.news[i];openM('<div class="tiny" style="padding-right:40px">'+esc(n.date)+' · '+esc(t(SC[n.sector].name))+'</div><h3 style="font-size:18px;margin:6px 0 10px;color:var(--tx)">'+esc(t(n.title))+'</h3><div>'+esc(t(n.body))+'</div><div style="margin-top:12px">'+srcLine(n)+'</div>'+(n.url?'<p><a href="'+esc(n.url)+'" target="_blank" rel="noopener">'+u('read')+' ↗</a></p>':''))}
 function showPt(i){var p=D.map[i];openM('<div style="padding-right:40px"><span class="dot" style="--c:'+TC[p.type]+'"></span><b style="font-size:18px">'+esc(p.name)+'</b></div><div class="muted">'+esc(p.owner)+' · '+u(p.type)+'</div><div class="kpis" style="margin:10px 0"><div class="kpi" style="--c:'+TC[p.type]+'"><div class="l">MW '+u('now')+'</div><div class="v">'+(p.mw_now||'—')+'</div></div><div class="kpi" style="--c:'+TC[p.type]+'"><div class="l">MW '+u('plan')+'</div><div class="v">'+(p.mw_plan||'—')+'</div><div class="n">'+(p.year||'')+'</div></div></div><div>'+esc(t(p.note))+'</div><div style="margin-top:8px">'+srcLine(p)+'</div><div class="tiny">'+u('locA')+'</div>')}
 function showEd(id){fetch(PREFIX+'data/editions/'+id+'.json').then(function(r){return r.json()}).then(function(e){openM('<div class="tiny" style="padding-right:40px">'+esc(t(e.edition))+'</div><h3 style="font-size:18px;margin:6px 0 10px;color:var(--tx)">'+esc(t(e.headline))+'</h3><div>'+esc(t(e.summary))+'</div><h3>'+u('changed')+'</h3><ul class="clean small">'+e.changes.map(function(x){return '<li>'+esc(t(x))+'</li>'}).join('')+'</ul><h3>'+u('heat')+'</h3>'+e.sectors.map(function(s){return '<div class="small"><span class="dot" style="--c:'+col(s.id)+'"></span>'+esc(t(s.name))+' '+s.momentum+' '+u(s.trend)+'</div>'}).join(''))}).catch(function(){openM('<div style="padding-right:40px">'+esc(id)+'</div>')})}
