@@ -36,7 +36,7 @@ for e in eds:
     for c in e['companies']: hist['scores'].setdefault(c['t'],[]).append([e['date'],c['score']])
 # --- weekly briefs: newest file per company; Intel Daily links ---
 INTEL='https://yct4792-cpu.github.io/intel-daily/'
-LINKED={t:INTEL+'co/'+t+'.html' for t in 'NVDA AMD GOOGL SPCX MSFT AVGO META ORCL MRVL CRWV AMZN TSM ASML SNDK MU ARM'.split()}
+LINKED={t:INTEL+'co/'+t+'.html' for t in 'NVDA AMD GOOGL SPCX MSFT AVGO META ORCL MRVL CRWV AMZN TSM ASML SNDK MU ARM TSLA SNOW QCOM'.split()}
 LINKED['INTC']=INTEL
 briefs={}
 bdir=os.path.join(DOCS,'data','briefs')

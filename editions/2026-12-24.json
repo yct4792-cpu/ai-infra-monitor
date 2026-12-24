@@ -6,8 +6,8 @@
   "zh": "2026年12月24日（周四）· 创刊版"
  },
  "headline": {
-  "en": "Memory, optics and cooling lead 2026; power stocks rebound in December while neoclouds face a funding squeeze",
-  "zh": "存储、光通信和冷却领跑2026；电力股12月反弹，新型云厂商面临融资压力"
+  "en": "Memory, chip tools, optics and cooling lead 2026; robots scale up while software stocks fall on agent fears",
+  "zh": "存储、芯片设备、光通信和冷却领跑2026；机器人放量，软件股因智能体担忧下跌"
  },
  "summary": {
   "en": "AI spending is still rising (about $785B of hyperscaler capex in 2026, near $1 trillion in 2027), but the money is flowing unevenly. Suppliers of scarce parts, such as HBM memory, optics and liquid cooling, won the year, while Nvidia, Oracle and the cash-hungry neoclouds fell. Power is the bottleneck that keeps getting bigger.",
@@ -77,41 +77,193 @@
  ],
  "sectors": [
   {
-   "id": "demand",
+   "id": "materials",
    "name": {
-    "en": "AI demand: clouds & labs",
-    "zh": "AI需求：云厂商与模型公司"
+    "en": "Materials",
+    "zh": "原材料"
    },
-   "momentum": 68,
+   "momentum": 62,
    "trend": "Steady",
    "view": true,
    "summary": {
-    "en": "Hyperscalers keep raising 2026 capex (about $785B for the group) and Alphabet says 2027 rises significantly, but their shares lag: Microsoft, Alphabet and Oracle are down for 2026.",
-    "zh": "超大规模云厂商不断上调2026年资本开支（合计约7,850亿美元），Alphabet称2027年还会显著增加；但股价落后：微软、Alphabet和甲骨文2026年均下跌。"
+    "en": "AI needs copper, gallium, germanium, tin and rare-earth magnets. BMI's AI minerals index is up 44.8% since late 2022 and 10.6% this year, but copper fell from a record $14,875/t in September to $11,760 by late November.",
+    "zh": "AI需要铜、镓、锗、锡和稀土磁材。BMI的AI矿产价格指数自2022年底上涨44.8%，今年涨10.6%；但铜价从9月创纪录的14,875美元/吨跌至11月底的11,760美元。"
    },
    "drivers": [
     {
-     "en": "Capex nearing $1 trillion in 2027 (Moody's)",
-     "zh": "2027年资本开支接近1万亿美元（穆迪）"
+     "en": "BMI sees hyperscaler capex up about 96% in 2026 and 50% in 2027",
+     "zh": "BMI预计云厂商资本开支2026年增约96%、2027年再增50%"
     },
     {
-     "en": "Huge contract backlogs: Microsoft RPO $677B, Oracle $664B",
-     "zh": "巨额合同储备：微软RPO 6,770亿美元，甲骨文6,640亿美元"
+     "en": "China's export bans on antimony and other metals",
+     "zh": "中国对锑等金属的出口禁令"
     }
    ],
    "risks": [
     {
-     "en": "Investors question returns on spending; Oracle down about 49% in 2026",
-     "zh": "投资者质疑投入回报；甲骨文2026年下跌约49%"
+     "en": "BMI expects most AI minerals to ease in 2027",
+     "zh": "BMI预计多数AI矿产2027年价格回落"
     },
     {
-     "en": "Higher component prices eat into budgets",
-     "zh": "零部件涨价挤占预算"
+     "en": "Prices swing with Chinese policy",
+     "zh": "价格随中国政策波动"
     }
    ],
    "bottleneck": {
-    "en": "Power and chips, not money, limit how fast they can build",
-    "zh": "限制建设速度的是电力和芯片，而不是资金"
+    "en": "Chinese control of gallium, germanium and heavy rare earths",
+    "zh": "中国对镓、锗和重稀土的控制"
+   }
+  },
+  {
+   "id": "power",
+   "name": {
+    "en": "Power generation",
+    "zh": "发电"
+   },
+   "momentum": 70,
+   "trend": "Heating",
+   "view": true,
+   "summary": {
+    "en": "Power names fell hard in 2026 (median about -20% to 4 Dec) but rallied in December: GE Vernova +19% and Constellation +21% in the week to 19 Dec, as turbine backlogs and nuclear deals keep growing.",
+    "zh": "电力股2026年大跌（截至12月4日中位数约-20%），但12月反弹：截至12月19日当周GE Vernova涨19%、Constellation涨21%，燃气轮机订单和核电协议持续增长。"
+   },
+   "drivers": [
+    {
+     "en": "GE Vernova backlog $197B, gas pricing per kW up almost 50% vs 2025",
+     "zh": "GE Vernova储备订单1,970亿美元，每千瓦燃机价格较2025年高近50%"
+    },
+    {
+     "en": "Hyperscaler nuclear deals: Meta up to 6.6 GW, Constellation 3,590 MW",
+     "zh": "云厂商核电协议：Meta最多6.6吉瓦，Constellation 3,590兆瓦"
+    }
+   ],
+   "risks": [
+    {
+     "en": "PJM warns of possible outages from summer 2027",
+     "zh": "PJM警告2027年夏季起可能限电"
+    },
+    {
+     "en": "Small-reactor makers years from revenue (Oklo -72%)",
+     "zh": "小型反应堆公司离营收还很远（Oklo -72%）"
+    }
+   ],
+   "bottleneck": {
+    "en": "Gas turbines booked into the 2030s",
+    "zh": "燃气轮机订单已排到2030年代"
+   }
+  },
+  {
+   "id": "space",
+   "name": {
+    "en": "Space power & orbital compute",
+    "zh": "太空能源与轨道算力"
+   },
+   "momentum": 72,
+   "trend": "Heating",
+   "view": true,
+   "summary": {
+    "en": "Orbital compute moved from slides to demos in 2026: Google's Suncatcher prototype reached orbit, Starcloud ran military workloads, and SpaceX plans its first Starmind compute satellites in 2027.",
+    "zh": "2026年轨道算力从概念走向演示：谷歌Suncatcher原型入轨，Starcloud运行军事任务，SpaceX计划2027年发射首批Starmind算力卫星。"
+   },
+   "drivers": [
+    {
+     "en": "SpaceX IPO raised $75B; FCC approved its 1M-satellite Starmind plan",
+     "zh": "SpaceX上市募资750亿美元；FCC批准其百万颗卫星的Starmind计划"
+    },
+    {
+     "en": "Rocket Lab making silicon solar arrays for gigawatt-scale space data centers",
+     "zh": "Rocket Lab生产用于吉瓦级太空数据中心的硅太阳能阵列"
+    }
+   ],
+   "risks": [
+    {
+     "en": "Launch cost must fall to about $200/kg (Google), likely mid-2030s",
+     "zh": "发射成本需降至约200美元/公斤（谷歌），可能要到2030年代中期"
+    },
+    {
+     "en": "Cooling and radiation in orbit are unsolved at scale",
+     "zh": "太空散热和辐射问题尚未大规模解决"
+    }
+   ],
+   "bottleneck": {
+    "en": "Launch cost per kg",
+    "zh": "每公斤发射成本"
+   }
+  },
+  {
+   "id": "equipment",
+   "name": {
+    "en": "Chip equipment & packaging",
+    "zh": "芯片设备与封装"
+   },
+   "momentum": 84,
+   "trend": "Heating",
+   "view": true,
+   "summary": {
+    "en": "Chipmakers are buying record amounts of tools for AI chips and HBM. SEMI forecasts equipment sales of $182B in 2026, up from $134.7B, rising to $279B by 2028.",
+    "zh": "芯片厂为AI芯片和HBM大举采购设备。SEMI预计设备销售额从1,347亿美元增至2026年的1,820亿美元，2028年达2,790亿美元。"
+   },
+   "drivers": [
+    {
+     "en": "2 nm logic, HBM and advanced packaging all need new tools",
+     "zh": "2纳米逻辑、HBM和先进封装都需要新设备"
+    },
+    {
+     "en": "Applied Materials expects its chip-equipment business to grow over 20% in 2026",
+     "zh": "应用材料预计2026年芯片设备业务增长超20%"
+    }
+   ],
+   "risks": [
+    {
+     "en": "China is the biggest buyer and export rules can cut sales",
+     "zh": "中国是最大买家，出口管制可能削减销售"
+    },
+    {
+     "en": "Equipment orders are cyclical",
+     "zh": "设备订单具周期性"
+    }
+   ],
+   "bottleneck": {
+    "en": "EUV tools and advanced-packaging capacity",
+    "zh": "EUV光刻机与先进封装产能"
+   }
+  },
+  {
+   "id": "grid",
+   "name": {
+    "en": "Grid & electrical",
+    "zh": "电网与电气设备"
+   },
+   "momentum": 74,
+   "trend": "Steady",
+   "view": true,
+   "summary": {
+    "en": "The grid is the slowest part of the chain. The IEA says the world needs about 26 million km of new lines by 2035, and copper, transformers and cables are already short.",
+    "zh": "电网是整条链中最慢的一环。国际能源署称到2035年全球需新增约2,600万公里线路，铜、变压器和电缆已经短缺。"
+   },
+   "drivers": [
+    {
+     "en": "Grid spending seen up 75% over the next decade (IEA)",
+     "zh": "未来十年电网投资预计增长75%（国际能源署）"
+    },
+    {
+     "en": "GE Vernova buying Trench (high-voltage gear) for about $9B",
+     "zh": "GE Vernova以约90亿美元收购高压设备商Trench"
+    }
+   ],
+   "risks": [
+    {
+     "en": "Permits and local backlash slow projects",
+     "zh": "审批和地方反对拖慢项目"
+    },
+    {
+     "en": "Utilities' rate cases cap spending speed",
+     "zh": "电价审批限制投资速度"
+    }
+   ],
+   "bottleneck": {
+    "en": "Transformers and switchgear lead times",
+    "zh": "变压器和开关柜交付周期"
    }
   },
   {
@@ -229,82 +381,6 @@
    }
   },
   {
-   "id": "power",
-   "name": {
-    "en": "Power generation",
-    "zh": "发电"
-   },
-   "momentum": 70,
-   "trend": "Heating",
-   "view": true,
-   "summary": {
-    "en": "Power names fell hard in 2026 (median about -20% to 4 Dec) but rallied in December: GE Vernova +19% and Constellation +21% in the week to 19 Dec, as turbine backlogs and nuclear deals keep growing.",
-    "zh": "电力股2026年大跌（截至12月4日中位数约-20%），但12月反弹：截至12月19日当周GE Vernova涨19%、Constellation涨21%，燃气轮机订单和核电协议持续增长。"
-   },
-   "drivers": [
-    {
-     "en": "GE Vernova backlog $197B, gas pricing per kW up almost 50% vs 2025",
-     "zh": "GE Vernova储备订单1,970亿美元，每千瓦燃机价格较2025年高近50%"
-    },
-    {
-     "en": "Hyperscaler nuclear deals: Meta up to 6.6 GW, Constellation 3,590 MW",
-     "zh": "云厂商核电协议：Meta最多6.6吉瓦，Constellation 3,590兆瓦"
-    }
-   ],
-   "risks": [
-    {
-     "en": "PJM warns of possible outages from summer 2027",
-     "zh": "PJM警告2027年夏季起可能限电"
-    },
-    {
-     "en": "Small-reactor makers years from revenue (Oklo -72%)",
-     "zh": "小型反应堆公司离营收还很远（Oklo -72%）"
-    }
-   ],
-   "bottleneck": {
-    "en": "Gas turbines booked into the 2030s",
-    "zh": "燃气轮机订单已排到2030年代"
-   }
-  },
-  {
-   "id": "grid",
-   "name": {
-    "en": "Grid & electrical",
-    "zh": "电网与电气设备"
-   },
-   "momentum": 74,
-   "trend": "Steady",
-   "view": true,
-   "summary": {
-    "en": "The grid is the slowest part of the chain. The IEA says the world needs about 26 million km of new lines by 2035, and copper, transformers and cables are already short.",
-    "zh": "电网是整条链中最慢的一环。国际能源署称到2035年全球需新增约2,600万公里线路，铜、变压器和电缆已经短缺。"
-   },
-   "drivers": [
-    {
-     "en": "Grid spending seen up 75% over the next decade (IEA)",
-     "zh": "未来十年电网投资预计增长75%（国际能源署）"
-    },
-    {
-     "en": "GE Vernova buying Trench (high-voltage gear) for about $9B",
-     "zh": "GE Vernova以约90亿美元收购高压设备商Trench"
-    }
-   ],
-   "risks": [
-    {
-     "en": "Permits and local backlash slow projects",
-     "zh": "审批和地方反对拖慢项目"
-    },
-    {
-     "en": "Utilities' rate cases cap spending speed",
-     "zh": "电价审批限制投资速度"
-    }
-   ],
-   "bottleneck": {
-    "en": "Transformers and switchgear lead times",
-    "zh": "变压器和开关柜交付周期"
-   }
-  },
-  {
    "id": "datacenter",
    "name": {
     "en": "Data centers & neoclouds",
@@ -381,41 +457,155 @@
    }
   },
   {
-   "id": "space",
+   "id": "demand",
    "name": {
-    "en": "Space power & orbital compute",
-    "zh": "太空能源与轨道算力"
+    "en": "AI demand: clouds & labs",
+    "zh": "AI需求：云厂商与模型公司"
    },
-   "momentum": 72,
-   "trend": "Heating",
+   "momentum": 68,
+   "trend": "Steady",
    "view": true,
    "summary": {
-    "en": "Orbital compute moved from slides to demos in 2026: Google's Suncatcher prototype reached orbit, Starcloud ran military workloads, and SpaceX plans its first Starmind compute satellites in 2027.",
-    "zh": "2026年轨道算力从概念走向演示：谷歌Suncatcher原型入轨，Starcloud运行军事任务，SpaceX计划2027年发射首批Starmind算力卫星。"
+    "en": "Hyperscalers keep raising 2026 capex (about $785B for the group) and Alphabet says 2027 rises significantly, but their shares lag: Microsoft, Alphabet and Oracle are down for 2026.",
+    "zh": "超大规模云厂商不断上调2026年资本开支（合计约7,850亿美元），Alphabet称2027年还会显著增加；但股价落后：微软、Alphabet和甲骨文2026年均下跌。"
    },
    "drivers": [
     {
-     "en": "SpaceX IPO raised $75B; FCC approved its 1M-satellite Starmind plan",
-     "zh": "SpaceX上市募资750亿美元；FCC批准其百万颗卫星的Starmind计划"
+     "en": "Capex nearing $1 trillion in 2027 (Moody's)",
+     "zh": "2027年资本开支接近1万亿美元（穆迪）"
     },
     {
-     "en": "Rocket Lab making silicon solar arrays for gigawatt-scale space data centers",
-     "zh": "Rocket Lab生产用于吉瓦级太空数据中心的硅太阳能阵列"
+     "en": "Huge contract backlogs: Microsoft RPO $677B, Oracle $664B",
+     "zh": "巨额合同储备：微软RPO 6,770亿美元，甲骨文6,640亿美元"
     }
    ],
    "risks": [
     {
-     "en": "Launch cost must fall to about $200/kg (Google), likely mid-2030s",
-     "zh": "发射成本需降至约200美元/公斤（谷歌），可能要到2030年代中期"
+     "en": "Investors question returns on spending; Oracle down about 49% in 2026",
+     "zh": "投资者质疑投入回报；甲骨文2026年下跌约49%"
     },
     {
-     "en": "Cooling and radiation in orbit are unsolved at scale",
-     "zh": "太空散热和辐射问题尚未大规模解决"
+     "en": "Higher component prices eat into budgets",
+     "zh": "零部件涨价挤占预算"
     }
    ],
    "bottleneck": {
-    "en": "Launch cost per kg",
-    "zh": "每公斤发射成本"
+    "en": "Power and chips, not money, limit how fast they can build",
+    "zh": "限制建设速度的是电力和芯片，而不是资金"
+   }
+  },
+  {
+   "id": "agents",
+   "name": {
+    "en": "Agentic AI & software",
+    "zh": "智能体AI与软件"
+   },
+   "momentum": 58,
+   "trend": "Cooling",
+   "view": true,
+   "summary": {
+    "en": "AI agents shipped everywhere in 2026, but company-wide use lags. Palantir nearly doubled revenue, while many software stocks fell (Salesforce -36%, ServiceNow -47% to 10 Dec) on fears that agents cut seat counts.",
+    "zh": "2026年AI智能体全面推出，但全公司范围使用滞后。Palantir营收近翻倍，而许多软件股下跌（截至12月10日Salesforce跌36%、ServiceNow跌47%），市场担心智能体减少席位数。"
+   },
+   "drivers": [
+    {
+     "en": "Palantir Q3 revenue +96%, US commercial +148%",
+     "zh": "Palantir第三季度营收+96%，美国商业+148%"
+    },
+    {
+     "en": "Microsoft 365 Copilot passed 30M paid seats in July",
+     "zh": "微软365 Copilot 7月付费席位超3,000万"
+    }
+   ],
+   "risks": [
+    {
+     "en": "Under a third of customers rolled out built-in AI company-wide (Futurum, May)",
+     "zh": "不到三分之一客户在全公司推广内置AI（Futurum，5月）"
+    },
+    {
+     "en": "Seat-based software revenue at risk",
+     "zh": "按席位收费的软件收入面临风险"
+    }
+   ],
+   "bottleneck": {
+    "en": "Integration with legacy systems and staff adoption",
+    "zh": "与旧系统集成及员工采用"
+   }
+  },
+  {
+   "id": "devices",
+   "name": {
+    "en": "AI devices & edge",
+    "zh": "AI终端与边缘"
+   },
+   "momentum": 60,
+   "trend": "Steady",
+   "view": true,
+   "summary": {
+    "en": "AI is moving onto phones, PCs and glasses. Over 3 million AI smart glasses shipped in Q3 2026 (+20%), and Meta held about 82% of them; Google and Samsung glasses start shipping this month.",
+    "zh": "AI正进入手机、电脑和眼镜。2026年第三季度AI智能眼镜出货超300万副（+20%），Meta约占82%；谷歌与三星眼镜本月开始发货。"
+   },
+   "drivers": [
+    {
+     "en": "On-device AI needs more memory and edge chips",
+     "zh": "端侧AI需要更多内存与边缘芯片"
+    },
+    {
+     "en": "Apple up about 27% in 2026 to 10 Dec",
+     "zh": "苹果2026年截至12月10日上涨约27%"
+    }
+   ],
+   "risks": [
+    {
+     "en": "Memory price surge raises device costs",
+     "zh": "存储涨价推高终端成本"
+    },
+    {
+     "en": "VR headset sales fell 80%",
+     "zh": "VR头显销量下降80%"
+    }
+   ],
+   "bottleneck": {
+    "en": "Memory costs and battery life",
+    "zh": "存储成本与续航"
+   }
+  },
+  {
+   "id": "robotics",
+   "name": {
+    "en": "Robotics & humanoids",
+    "zh": "机器人与人形机器人"
+   },
+   "momentum": 70,
+   "trend": "Heating",
+   "view": true,
+   "summary": {
+    "en": "Humanoids are early but scaling: about 20,000 shipped in 2025 (95% Chinese-made) and about 60,000 forecast for 2026; disclosed funding reached $11.8B. Orders still run ahead of real deployments.",
+    "zh": "人形机器人尚处早期但在放量：2025年出货约2万台（95%为中国制造），2026年预计约6万台；已披露融资达118亿美元。订单仍明显多于实际部署。"
+   },
+   "drivers": [
+    {
+     "en": "Figure valued at $39B; Tesla building Optimus lines in Fremont and Texas",
+     "zh": "Figure估值390亿美元；特斯拉在弗里蒙特和德州建Optimus产线"
+    },
+    {
+     "en": "Chinese makers (Unitree, AgiBot, UBTech) lead volume",
+     "zh": "中国厂商（宇树、智元、优必选）出货领先"
+    }
+   ],
+   "risks": [
+    {
+     "en": "Pilots, not fleets: revenue is still small",
+     "zh": "多为试点而非规模部署：收入仍小"
+    },
+    {
+     "en": "US-China tech rivalry over robots",
+     "zh": "中美机器人技术竞争"
+    }
+   ],
+   "bottleneck": {
+    "en": "Actuators, reducers, sensors and AI 'robot brains'",
+    "zh": "执行器、减速器、传感器与机器人大脑"
    }
   }
  ],
@@ -1841,6 +2031,611 @@
    "src": "Payload",
    "url": "https://payloadspace.com/2026-wrapped-orbital-data-centers/",
    "date": "2026-12-21"
+  },
+  {
+   "t": "FCX",
+   "name": "Freeport-McMoRan",
+   "sector": "materials",
+   "role": {
+    "en": "Copper miner",
+    "zh": "铜矿商"
+   },
+   "stance": "Watch",
+   "score": 64,
+   "fact": {
+    "en": "Copper hit a record $14,875/t on 10 Sep, then fell to $11,760 by 24 Nov",
+    "zh": "铜价9月10日创14,875美元/吨纪录，11月24日跌至11,760美元"
+   },
+   "fact_view": false,
+   "src": "BMI via TNGlobal",
+   "url": "https://technode.global/2026/11/27/ai-data-center-boom-drives-44-8-percent-surge-in-critical-minerals-prices-since-2022-bmi/",
+   "date": "2026-11-27",
+   "q": {
+    "y": "FCX",
+    "g": "FCX:NYSE"
+   }
+  },
+  {
+   "t": "MP",
+   "name": "MP Materials",
+   "sector": "materials",
+   "role": {
+    "en": "US rare-earth magnets",
+    "zh": "美国稀土磁材"
+   },
+   "stance": "Potential boom",
+   "score": 70,
+   "fact": {
+    "en": "Magnet metal NdPr oxide up 18.3% since Nov 2022 while heavy rare earths fell",
+    "zh": "钕镨氧化物自2022年11月上涨18.3%，重稀土则下跌"
+   },
+   "fact_view": false,
+   "src": "BMI via TNGlobal",
+   "url": "https://technode.global/2026/11/27/ai-data-center-boom-drives-44-8-percent-surge-in-critical-minerals-prices-since-2022-bmi/",
+   "date": "2026-11-27",
+   "q": {
+    "y": "MP",
+    "g": "MP:NYSE"
+   }
+  },
+  {
+   "t": "CCJ",
+   "name": "Cameco",
+   "sector": "materials",
+   "role": {
+    "en": "Uranium for nuclear power",
+    "zh": "核电用铀"
+   },
+   "stance": "Growing",
+   "score": 68,
+   "fact": {
+    "en": "Supplies fuel for the nuclear deals that power AI campuses (view)",
+    "zh": "为AI园区的核电协议提供燃料（观点）"
+   },
+   "fact_view": true,
+   "q": {
+    "y": "CCJ",
+    "g": "CCJ:NYSE"
+   }
+  },
+  {
+   "t": "AMAT",
+   "name": "Applied Materials",
+   "sector": "equipment",
+   "role": {
+    "en": "Chip-making tools",
+    "zh": "芯片制造设备"
+   },
+   "stance": "Leader",
+   "score": 82,
+   "fact": {
+    "en": "Expects its chip-equipment business to grow over 20% in 2026; record DRAM tool revenue",
+    "zh": "预计2026年芯片设备业务增长超20%；DRAM设备收入创纪录"
+   },
+   "fact_view": false,
+   "src": "Manufacturing Dive via Yahoo Finance",
+   "url": "https://finance.yahoo.com/news/applied-materials-expects-20-growth-104716002.html",
+   "date": "2026-02-23",
+   "q": {
+    "y": "AMAT",
+    "g": "AMAT:NASDAQ"
+   }
+  },
+  {
+   "t": "LRCX",
+   "name": "Lam Research",
+   "sector": "equipment",
+   "role": {
+    "en": "Etch and deposition tools (HBM, 3D NAND)",
+    "zh": "刻蚀与沉积设备（HBM、3D NAND）"
+   },
+   "stance": "Growing",
+   "score": 82,
+   "fact": {
+    "en": "Memory tools ride the HBM build-out; SEMI sees DRAM equipment at $78.8B by 2028 (view)",
+    "zh": "存储设备受益HBM扩产；SEMI预计2028年DRAM设备达788亿美元（观点）"
+   },
+   "fact_view": true,
+   "q": {
+    "y": "LRCX",
+    "g": "LRCX:NASDAQ"
+   }
+  },
+  {
+   "t": "KLAC",
+   "name": "KLA",
+   "sector": "equipment",
+   "role": {
+    "en": "Inspection and process control",
+    "zh": "检测与制程控制"
+   },
+   "stance": "Leader",
+   "score": 78,
+   "fact": {
+    "en": "More complex AI chips need more inspection (view)",
+    "zh": "AI芯片越复杂越需要检测（观点）"
+   },
+   "fact_view": true,
+   "q": {
+    "y": "KLAC",
+    "g": "KLAC:NASDAQ"
+   }
+  },
+  {
+   "t": "8035.T",
+   "name": "Tokyo Electron",
+   "sector": "equipment",
+   "role": {
+    "en": "Coaters, etch, deposition",
+    "zh": "涂胶、刻蚀与沉积设备"
+   },
+   "stance": "Growing",
+   "score": 74,
+   "fact": {
+    "en": "Key supplier to TSMC and memory makers (view)",
+    "zh": "台积电和存储厂的关键供应商（观点）"
+   },
+   "fact_view": true,
+   "q": {
+    "y": "8035.T",
+    "g": "8035:TYO"
+   }
+  },
+  {
+   "t": "AMKR",
+   "name": "Amkor",
+   "sector": "equipment",
+   "role": {
+    "en": "Advanced packaging and test",
+    "zh": "先进封装与测试"
+   },
+   "stance": "Potential boom",
+   "score": 72,
+   "fact": {
+    "en": "Assembly and packaging spend seen rising to $11.2B by 2028 (SEMI)",
+    "zh": "SEMI预计封装设备支出2028年增至112亿美元"
+   },
+   "fact_view": false,
+   "src": "SEMI via TechPowerUp",
+   "url": "https://www.techpowerup.com/355623/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-usd-279-billion-in-2028?type=News",
+   "date": "2026-12-09",
+   "q": {
+    "y": "AMKR",
+    "g": "AMKR:NASDAQ"
+   }
+  },
+  {
+   "t": "PLTR",
+   "name": "Palantir",
+   "sector": "agents",
+   "role": {
+    "en": "AI platform (AIP) for business and government",
+    "zh": "面向企业与政府的AI平台（AIP）"
+   },
+   "stance": "Leader",
+   "score": 86,
+   "fact": {
+    "en": "Q3 revenue $2.31B (+96%); US commercial $984M (+148%); FY guide $8.53B",
+    "zh": "第三季度营收23.1亿美元（+96%）；美国商业9.84亿美元（+148%）；全年指引85.3亿美元"
+   },
+   "fact_view": false,
+   "ytd": 3.9,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "Futurum",
+   "url": "https://futurumgroup.com/insights/palantir-q3-fy-2026-earnings-us-commercial-revenue-overtakes-us-government/",
+   "date": "2026-11-05",
+   "q": {
+    "y": "PLTR",
+    "g": "PLTR:NASDAQ"
+   }
+  },
+  {
+   "t": "CRM",
+   "name": "Salesforce",
+   "sector": "agents",
+   "role": {
+    "en": "Agentforce CRM agents",
+    "zh": "Agentforce客户关系智能体"
+   },
+   "stance": "Risk",
+   "score": 56,
+   "fact": {
+    "en": "Customers buying or rolling out Agentforce rose to 27.3% (May 2026)",
+    "zh": "购买或部署Agentforce的客户升至27.3%（2026年5月）"
+   },
+   "fact_view": false,
+   "ytd": -35.8,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "Futurum",
+   "url": "https://futurumgroup.com/insights/agentic-workflows-shipped-in-2026-and-ai-buyers-went-back-to-seats/",
+   "date": "2026-12-18",
+   "q": {
+    "y": "CRM",
+    "g": "CRM:NYSE"
+   }
+  },
+  {
+   "t": "NOW",
+   "name": "ServiceNow",
+   "sector": "agents",
+   "role": {
+    "en": "Workflow AI agents",
+    "zh": "工作流AI智能体"
+   },
+   "stance": "Watch",
+   "score": 58,
+   "fact": {
+    "en": "Evaluators reporting significant value from its agents rose to 11.1%",
+    "zh": "认为其智能体带来显著价值的评估者升至11.1%"
+   },
+   "fact_view": false,
+   "ytd": -47.1,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "Futurum",
+   "url": "https://futurumgroup.com/insights/agentic-workflows-shipped-in-2026-and-ai-buyers-went-back-to-seats/",
+   "date": "2026-12-18",
+   "q": {
+    "y": "NOW",
+    "g": "NOW:NYSE"
+   }
+  },
+  {
+   "t": "SNOW",
+   "name": "Snowflake",
+   "sector": "agents",
+   "role": {
+    "en": "Data cloud for AI",
+    "zh": "面向AI的数据云"
+   },
+   "stance": "Growing",
+   "score": 70,
+   "fact": {
+    "en": "Up about 34% in 2026 to 10 Dec; Nebius customer",
+    "zh": "2026年截至12月10日上涨约34%；Nebius客户"
+   },
+   "fact_view": false,
+   "ytd": 33.6,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+   "date": "2026-12-10",
+   "q": {
+    "y": "SNOW",
+    "g": "SNOW:NYSE"
+   }
+  },
+  {
+   "t": "PATH",
+   "name": "UiPath",
+   "sector": "agents",
+   "role": {
+    "en": "Automation and agent orchestration",
+    "zh": "自动化与智能体编排"
+   },
+   "stance": "Watch",
+   "score": 56,
+   "fact": {
+    "en": "Agents could expand or replace classic automation (view)",
+    "zh": "智能体可能扩展也可能取代传统自动化（观点）"
+   },
+   "fact_view": true,
+   "q": {
+    "y": "PATH",
+    "g": "PATH:NYSE"
+   }
+  },
+  {
+   "t": "AAPL",
+   "name": "Apple",
+   "sector": "devices",
+   "role": {
+    "en": "iPhone, Mac, on-device AI",
+    "zh": "iPhone、Mac与端侧AI"
+   },
+   "stance": "Leader",
+   "score": 72,
+   "fact": {
+    "en": "Up about 27% in 2026 to 10 Dec",
+    "zh": "2026年截至12月10日上涨约27%"
+   },
+   "fact_view": false,
+   "ytd": 26.7,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+   "date": "2026-12-10",
+   "q": {
+    "y": "AAPL",
+    "g": "AAPL:NASDAQ"
+   }
+  },
+  {
+   "t": "QCOM",
+   "name": "Qualcomm",
+   "sector": "devices",
+   "role": {
+    "en": "Phone, PC and glasses chips",
+    "zh": "手机、电脑与眼镜芯片"
+   },
+   "stance": "Watch",
+   "score": 62,
+   "fact": {
+    "en": "Down about 10% in 2026 to 10 Dec",
+    "zh": "2026年截至12月10日下跌约10%"
+   },
+   "fact_view": false,
+   "ytd": -9.7,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+   "date": "2026-12-10",
+   "q": {
+    "y": "QCOM",
+    "g": "QCOM:NASDAQ"
+   }
+  },
+  {
+   "t": "EL.PA",
+   "name": "EssilorLuxottica",
+   "sector": "devices",
+   "role": {
+    "en": "Makes Ray-Ban Meta glasses",
+    "zh": "Ray-Ban Meta眼镜制造商"
+   },
+   "stance": "Growing",
+   "score": 72,
+   "fact": {
+    "en": "Meta-brand glasses held about 82% of AI glasses in Q3 2026",
+    "zh": "第三季度Meta品牌眼镜约占AI眼镜82%"
+   },
+   "fact_view": false,
+   "src": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/ai-smart-glasses-q3-2026-shipments-meta-share.html",
+   "date": "2026-12-02",
+   "q": {
+    "y": "EL.PA",
+    "g": "EL:EPA"
+   }
+  },
+  {
+   "t": "1810.HK",
+   "name": "Xiaomi",
+   "sector": "devices",
+   "role": {
+    "en": "Phones, AI glasses, EVs",
+    "zh": "手机、AI眼镜与电动车"
+   },
+   "stance": "Watch",
+   "score": 62,
+   "fact": {
+    "en": "Among the challengers in AI glasses (no share given)",
+    "zh": "AI眼镜挑战者之一（未给出份额）"
+   },
+   "fact_view": false,
+   "src": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/ai-smart-glasses-q3-2026-shipments-meta-share.html",
+   "date": "2026-12-02",
+   "q": {
+    "y": "1810.HK",
+    "g": "1810:HKG"
+   }
+  },
+  {
+   "t": "TSLA",
+   "name": "Tesla",
+   "sector": "robotics",
+   "role": {
+    "en": "Optimus humanoid",
+    "zh": "Optimus人形机器人"
+   },
+   "stance": "Watch",
+   "score": 64,
+   "fact": {
+    "en": "Optimus production planned in Fremont; Giga Texas line from summer 2027; useful outside Tesla in 2027 (Musk)",
+    "zh": "Optimus计划在弗里蒙特生产；德州工厂产线2027年夏投产；马斯克称2027年可在特斯拉外使用"
+   },
+   "fact_view": false,
+   "ytd": -22.0,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-tesla-optimus-robot-launch-timeline/",
+   "date": "2026-04-29",
+   "q": {
+    "y": "TSLA",
+    "g": "TSLA:NASDAQ"
+   }
+  },
+  {
+   "t": "9880.HK",
+   "name": "UBTech",
+   "sector": "robotics",
+   "role": {
+    "en": "Chinese humanoid maker",
+    "zh": "中国人形机器人厂商"
+   },
+   "stance": "Growing",
+   "score": 70,
+   "fact": {
+    "en": "Shipped 1,079 full-size humanoids in 2025 for $122M of humanoid revenue",
+    "zh": "2025年交付1,079台全尺寸人形机器人，人形机器人收入1.22亿美元"
+   },
+   "fact_view": false,
+   "src": "Robotics 24/7",
+   "url": "https://www.robotics247.com/article/humanoid-orders-vs-actual-deployments-how-much-commercial-progress-is-really-happening",
+   "date": "2026-10-12",
+   "q": {
+    "y": "9880.HK",
+    "g": "9880:HKG"
+   }
+  },
+  {
+   "t": "TER",
+   "name": "Teradyne",
+   "sector": "robotics",
+   "role": {
+    "en": "Universal Robots cobots + chip testers",
+    "zh": "优傲协作机器人与芯片测试"
+   },
+   "stance": "Growing",
+   "score": 70,
+   "fact": {
+    "en": "Gains from both robot arms and AI-chip testing; SEMI sees test equipment at $17.7B in 2026",
+    "zh": "受益于机械臂和AI芯片测试；SEMI预计2026年测试设备达177亿美元"
+   },
+   "fact_view": false,
+   "src": "SEMI via TechPowerUp",
+   "url": "https://www.techpowerup.com/355623/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-usd-279-billion-in-2028?type=News",
+   "date": "2026-12-09",
+   "q": {
+    "y": "TER",
+    "g": "TER:NASDAQ"
+   }
+  },
+  {
+   "t": "6954.T",
+   "name": "Fanuc",
+   "sector": "robotics",
+   "role": {
+    "en": "Industrial robots",
+    "zh": "工业机器人"
+   },
+   "stance": "Watch",
+   "score": 60,
+   "fact": {
+    "en": "Largest industrial-robot maker; factory AI upgrades (view)",
+    "zh": "最大的工业机器人厂商；工厂AI升级（观点）"
+   },
+   "fact_view": true,
+   "q": {
+    "y": "6954.T",
+    "g": "6954:TYO"
+   }
+  },
+  {
+   "t": "6324.T",
+   "name": "Harmonic Drive",
+   "sector": "robotics",
+   "role": {
+    "en": "Precision reducers for robot joints",
+    "zh": "机器人关节精密减速器"
+   },
+   "stance": "Potential boom",
+   "score": 68,
+   "fact": {
+    "en": "Every humanoid joint needs a reducer (view)",
+    "zh": "每个人形机器人关节都需要减速器（观点）"
+   },
+   "fact_view": true,
+   "q": {
+    "y": "6324.T",
+    "g": "6324:TYO"
+   }
+  },
+  {
+   "t": "HSAI",
+   "name": "Hesai",
+   "sector": "robotics",
+   "role": {
+    "en": "Lidar sensors for robots and cars",
+    "zh": "机器人与汽车激光雷达"
+   },
+   "stance": "Potential boom",
+   "score": 66,
+   "fact": {
+    "en": "Robots and robotaxis need 3D sensing (view)",
+    "zh": "机器人与无人车需要3D感知（观点）"
+   },
+   "fact_view": true,
+   "q": {
+    "y": "HSAI",
+    "g": "HSAI:NASDAQ"
+   }
+  },
+  {
+   "t": "SYM",
+   "name": "Symbotic",
+   "sector": "robotics",
+   "role": {
+    "en": "Warehouse robots",
+    "zh": "仓储机器人"
+   },
+   "stance": "Growing",
+   "score": 66,
+   "fact": {
+    "en": "AI warehouse automation for big retailers (view)",
+    "zh": "为大型零售商提供AI仓储自动化（观点）"
+   },
+   "fact_view": true,
+   "q": {
+    "y": "SYM",
+    "g": "SYM:NASDAQ"
+   }
+  },
+  {
+   "t": "Figure",
+   "name": "Figure AI (private)",
+   "sector": "robotics",
+   "role": {
+    "en": "US humanoid maker",
+    "zh": "美国人形机器人厂商"
+   },
+   "stance": "Potential boom",
+   "score": 72,
+   "fact": {
+    "en": "$39B valuation; BotQ plant targets 12,000 robots a year; BMW pilot",
+    "zh": "估值390亿美元；BotQ工厂目标年产1.2万台；宝马试点"
+   },
+   "fact_view": false,
+   "src": "Robotics 24/7",
+   "url": "https://www.robotics247.com/article/humanoid-orders-vs-actual-deployments-how-much-commercial-progress-is-really-happening",
+   "date": "2026-10-12"
+  },
+  {
+   "t": "Unitree",
+   "name": "Unitree (private)",
+   "sector": "robotics",
+   "role": {
+    "en": "Chinese humanoid and robot-dog maker",
+    "zh": "中国人形机器人与机器狗厂商"
+   },
+   "stance": "Growing",
+   "score": 74,
+   "fact": {
+    "en": "With AgiBot, shipped about three of every four humanoids in H1 2026",
+    "zh": "与智元合计约占2026年上半年人形机器人出货的四分之三"
+   },
+   "fact_view": false,
+   "src": "Robotics 24/7",
+   "url": "https://www.robotics247.com/article/humanoid-orders-vs-actual-deployments-how-much-commercial-progress-is-really-happening",
+   "date": "2026-10-12"
   }
  ],
  "news": [
@@ -2039,6 +2834,90 @@
    },
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/news/optics-stock-dominated-2026-applied-190755501.html"
+  },
+  {
+   "sector": "equipment",
+   "date": "2026-12-09",
+   "title": {
+    "en": "Chip-equipment sales head for $279B",
+    "zh": "芯片设备销售额迈向2,790亿美元"
+   },
+   "body": {
+    "en": "SEMI forecasts total equipment sales of $182B in 2026, $240B in 2027 and $279B in 2028, led by AI chips, HBM and 2 nm logic. China, Taiwan and Korea stay the top three markets.",
+    "zh": "SEMI预计设备总销售额2026年1,820亿美元、2027年2,400亿、2028年2,790亿美元，由AI芯片、HBM和2纳米逻辑带动。中国、台湾和韩国仍是前三大市场。"
+   },
+   "src": "SEMI via TechPowerUp",
+   "url": "https://www.techpowerup.com/355623/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-usd-279-billion-in-2028?type=News"
+  },
+  {
+   "sector": "devices",
+   "date": "2026-12-02",
+   "title": {
+    "en": "AI glasses: Meta holds 82%",
+    "zh": "AI眼镜：Meta占82%"
+   },
+   "body": {
+    "en": "More than 3 million AI smart glasses shipped in Q3 2026, up about 20%. Meta's share rose to about 82%; Google and Samsung glasses start shipping in December.",
+    "zh": "2026年第三季度AI智能眼镜出货超300万副，增长约20%。Meta份额升至约82%；谷歌与三星眼镜12月开始发货。"
+   },
+   "src": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/ai-smart-glasses-q3-2026-shipments-meta-share.html"
+  },
+  {
+   "sector": "agents",
+   "date": "2026-12-18",
+   "title": {
+    "en": "Agents shipped, company-wide use lagged",
+    "zh": "智能体已上线，全面使用滞后"
+   },
+   "body": {
+    "en": "Microsoft 365 Copilot passed 30 million paid seats, about 7% of commercial users. Agentforce buyers rose to 27.3% of Salesforce customers, but fewer evaluators reported significant value.",
+    "zh": "微软365 Copilot付费席位超3,000万，约占商业用户7%。购买Agentforce的Salesforce客户升至27.3%，但认为价值显著的评估者减少。"
+   },
+   "src": "Futurum",
+   "url": "https://futurumgroup.com/insights/agentic-workflows-shipped-in-2026-and-ai-buyers-went-back-to-seats/"
+  },
+  {
+   "sector": "agents",
+   "date": "2026-11-05",
+   "title": {
+    "en": "Palantir revenue nearly doubles",
+    "zh": "Palantir营收近翻倍"
+   },
+   "body": {
+    "en": "Q3 revenue rose 96% to $2.31B, US commercial revenue (+148%) passed US government for the first time, and full-year guidance rose to $8.53B.",
+    "zh": "第三季度营收增长96%至23.1亿美元，美国商业收入（+148%）首次超过美国政府收入，全年指引上调至85.3亿美元。"
+   },
+   "src": "Futurum",
+   "url": "https://futurumgroup.com/insights/palantir-q3-fy-2026-earnings-us-commercial-revenue-overtakes-us-government/"
+  },
+  {
+   "sector": "materials",
+   "date": "2026-11-27",
+   "title": {
+    "en": "AI minerals index up 44.8% since 2022",
+    "zh": "AI矿产指数自2022年涨44.8%"
+   },
+   "body": {
+    "en": "BMI's index of metals used in AI hardware is up 10.6% this year after peaking in February. Copper fell from a September record to its lowest since March.",
+    "zh": "BMI的AI硬件金属指数今年上涨10.6%，2月见顶。铜价从9月纪录高位跌至3月以来最低。"
+   },
+   "src": "BMI via TNGlobal",
+   "url": "https://technode.global/2026/11/27/ai-data-center-boom-drives-44-8-percent-surge-in-critical-minerals-prices-since-2022-bmi/"
+  },
+  {
+   "sector": "robotics",
+   "date": "2026-10-12",
+   "title": {
+    "en": "Humanoid orders run ahead of deployments",
+    "zh": "人形机器人订单远超实际部署"
+   },
+   "body": {
+    "en": "About 19,100 humanoids shipped in H1 2026, mostly from AgiBot and Unitree, with about 60,000 forecast for the year. Disclosed funding reached $11.8B across 26 companies.",
+    "zh": "2026年上半年人形机器人出货约19,100台，主要来自智元和宇树，全年预计约6万台。26家公司已披露融资达118亿美元。"
+   },
+   "src": "Robotics 24/7",
+   "url": "https://www.robotics247.com/article/humanoid-orders-vs-actual-deployments-how-much-commercial-progress-is-really-happening"
   }
  ],
  "map": [
@@ -2266,6 +3145,241 @@
     "zh": "东南亚主要数据中心枢纽，离你很近（观点：关注AI园区消息）"
    },
    "loc_approx": true
+  },
+  {
+   "name": "TSMC Hsinchu",
+   "owner": "TSMC",
+   "lat": 24.78,
+   "lon": 120.99,
+   "mw_now": null,
+   "mw_plan": null,
+   "year": null,
+   "type": "fab",
+   "note": {
+    "en": "Main leading-edge fabs and CoWoS packaging (background)",
+    "zh": "主要先进制程与CoWoS封装基地（背景）"
+   },
+   "loc_approx": true,
+   "lp": null
+  },
+  {
+   "name": "TSMC Arizona",
+   "owner": "TSMC",
+   "lat": 33.75,
+   "lon": -112.15,
+   "mw_now": null,
+   "mw_plan": null,
+   "year": null,
+   "type": "fab",
+   "note": {
+    "en": "US fabs for AI chips (background)",
+    "zh": "美国AI芯片晶圆厂（背景）"
+   },
+   "loc_approx": true,
+   "lp": "l"
+  },
+  {
+   "name": "Samsung Pyeongtaek",
+   "owner": "Samsung",
+   "lat": 37.02,
+   "lon": 127.05,
+   "mw_now": null,
+   "mw_plan": null,
+   "year": 2028,
+   "type": "fab",
+   "note": {
+    "en": "New memory plant due 2028",
+    "zh": "新存储工厂2028年投产"
+   },
+   "loc_approx": true,
+   "lp": "l",
+   "src": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/dram-shortage",
+   "date": "2026-02-10"
+  },
+  {
+   "name": "SK Hynix Cheongju",
+   "owner": "SK Hynix",
+   "lat": 36.64,
+   "lon": 127.49,
+   "mw_now": null,
+   "mw_plan": null,
+   "year": 2027,
+   "type": "fab",
+   "note": {
+    "en": "New HBM fab 2027",
+    "zh": "新HBM工厂2027年"
+   },
+   "loc_approx": true,
+   "lp": null,
+   "src": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/dram-shortage",
+   "date": "2026-02-10"
+  },
+  {
+   "name": "SK Hynix Indiana",
+   "owner": "SK Hynix",
+   "lat": 40.43,
+   "lon": -86.91,
+   "mw_now": null,
+   "mw_plan": null,
+   "year": 2028,
+   "type": "fab",
+   "note": {
+    "en": "Indiana facility due end-2028",
+    "zh": "印第安纳工厂，2028年底"
+   },
+   "loc_approx": true,
+   "lp": "b",
+   "src": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/dram-shortage",
+   "date": "2026-02-10"
+  },
+  {
+   "name": "Micron Singapore",
+   "owner": "Micron",
+   "lat": 1.36,
+   "lon": 103.95,
+   "mw_now": null,
+   "mw_plan": null,
+   "year": 2027,
+   "type": "fab",
+   "note": {
+    "en": "HBM fab 2027",
+    "zh": "HBM工厂2027年"
+   },
+   "loc_approx": true,
+   "lp": "b",
+   "src": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/dram-shortage",
+   "date": "2026-02-10"
+  },
+  {
+   "name": "Micron New York",
+   "owner": "Micron",
+   "lat": 43.18,
+   "lon": -76.17,
+   "mw_now": null,
+   "mw_plan": null,
+   "year": 2030,
+   "type": "fab",
+   "note": {
+    "en": "Memory complex, full output 2030",
+    "zh": "存储基地，2030年满产"
+   },
+   "loc_approx": true,
+   "lp": null,
+   "src": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/dram-shortage",
+   "date": "2026-02-10"
+  },
+  {
+   "name": "ASML Veldhoven",
+   "owner": "ASML",
+   "lat": 51.41,
+   "lon": 5.42,
+   "mw_now": null,
+   "mw_plan": null,
+   "year": null,
+   "type": "fab",
+   "note": {
+    "en": "Only maker of EUV lithography tools (background)",
+    "zh": "全球唯一EUV光刻机制造商（背景）"
+   },
+   "loc_approx": true,
+   "lp": null
+  },
+  {
+   "name": "Mountain Pass",
+   "owner": "MP Materials",
+   "lat": 35.47,
+   "lon": -115.53,
+   "mw_now": null,
+   "mw_plan": null,
+   "year": null,
+   "type": "materials",
+   "note": {
+    "en": "US rare-earth mine and magnet supply (background)",
+    "zh": "美国稀土矿与磁材供应（背景）"
+   },
+   "loc_approx": true,
+   "lp": "b"
+  },
+  {
+   "name": "Tesla Fremont",
+   "owner": "Tesla Optimus",
+   "lat": 37.49,
+   "lon": -121.94,
+   "mw_now": null,
+   "mw_plan": null,
+   "year": 2026,
+   "type": "robotics",
+   "note": {
+    "en": "Optimus production planned here",
+    "zh": "计划在此生产Optimus"
+   },
+   "loc_approx": true,
+   "lp": "l",
+   "src": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-tesla-optimus-robot-launch-timeline/",
+   "date": "2026-04-29"
+  },
+  {
+   "name": "Giga Texas",
+   "owner": "Tesla Optimus",
+   "lat": 30.22,
+   "lon": -97.62,
+   "mw_now": null,
+   "mw_plan": null,
+   "year": 2027,
+   "type": "robotics",
+   "note": {
+    "en": "Second Optimus line from summer 2027",
+    "zh": "第二条Optimus产线2027年夏投产"
+   },
+   "loc_approx": true,
+   "lp": "b",
+   "src": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-tesla-optimus-robot-launch-timeline/",
+   "date": "2026-04-29"
+  },
+  {
+   "name": "Unitree Hangzhou",
+   "owner": "Unitree",
+   "lat": 30.27,
+   "lon": 120.15,
+   "mw_now": null,
+   "mw_plan": null,
+   "year": null,
+   "type": "robotics",
+   "note": {
+    "en": "Top humanoid shipper with AgiBot (location background)",
+    "zh": "与智元并列人形机器人出货龙头（位置为背景信息）"
+   },
+   "loc_approx": true,
+   "lp": "l",
+   "src": "Robotics 24/7",
+   "url": "https://www.robotics247.com/article/humanoid-orders-vs-actual-deployments-how-much-commercial-progress-is-really-happening",
+   "date": "2026-10-12"
+  },
+  {
+   "name": "UBTech Shenzhen",
+   "owner": "UBTech",
+   "lat": 22.54,
+   "lon": 114.06,
+   "mw_now": null,
+   "mw_plan": null,
+   "year": null,
+   "type": "robotics",
+   "note": {
+    "en": "1,079 humanoids shipped in 2025",
+    "zh": "2025年交付1,079台人形机器人"
+   },
+   "loc_approx": true,
+   "lp": "l",
+   "src": "Robotics 24/7",
+   "url": "https://www.robotics247.com/article/humanoid-orders-vs-actual-deployments-how-much-commercial-progress-is-really-happening",
+   "date": "2026-10-12"
   }
  ],
  "charts": {
@@ -2324,6 +3438,10 @@
   {
    "en": "First edition: today's scores are the baseline for the trend lines.",
    "zh": "创刊版：今天的评分是趋势线的基准。"
+  },
+  {
+   "en": "Added the full chain: materials, chip equipment, agentic AI, AI devices and robotics (26 more companies).",
+   "zh": "新增完整产业链：原材料、芯片设备、智能体AI、AI终端和机器人（新增26家公司）。"
   }
  ],
  "watch": [
@@ -2463,6 +3581,46 @@
    "name": "Data Center Frontier",
    "url": "https://www.datacenterfrontier.com/machine-learning/article/55357689/vertivs-ai-infrastructure-surge-record-orders-liquid-cooling-expansion-and-grid-scale-power-reshape-data-center-growth",
    "date": "2026-02-16"
+  },
+  {
+   "name": "SEMI via TechPowerUp",
+   "url": "https://www.techpowerup.com/355623/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-usd-279-billion-in-2028?type=News",
+   "date": "2026-12-09"
+  },
+  {
+   "name": "Manufacturing Dive via Yahoo Finance",
+   "url": "https://finance.yahoo.com/news/applied-materials-expects-20-growth-104716002.html",
+   "date": "2026-02-23"
+  },
+  {
+   "name": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/ai-smart-glasses-q3-2026-shipments-meta-share.html",
+   "date": "2026-12-02"
+  },
+  {
+   "name": "Robotics 24/7",
+   "url": "https://www.robotics247.com/article/humanoid-orders-vs-actual-deployments-how-much-commercial-progress-is-really-happening",
+   "date": "2026-10-12"
+  },
+  {
+   "name": "Futurum",
+   "url": "https://futurumgroup.com/insights/agentic-workflows-shipped-in-2026-and-ai-buyers-went-back-to-seats/",
+   "date": "2026-12-18"
+  },
+  {
+   "name": "Futurum",
+   "url": "https://futurumgroup.com/insights/palantir-q3-fy-2026-earnings-us-commercial-revenue-overtakes-us-government/",
+   "date": "2026-11-05"
+  },
+  {
+   "name": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-tesla-optimus-robot-launch-timeline/",
+   "date": "2026-04-29"
+  },
+  {
+   "name": "BMI via TNGlobal",
+   "url": "https://technode.global/2026/11/27/ai-data-center-boom-drives-44-8-percent-surge-in-critical-minerals-prices-since-2022-bmi/",
+   "date": "2026-11-27"
   }
  ]
 }
