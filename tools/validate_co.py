@@ -19,6 +19,24 @@ def check(path):
     tickers = {c["t"] for c in json.load(open(sorted(glob.glob(os.path.join(root, "editions", "????-??-??.json")))[-1]))["companies"]}
     if d.get("ticker") not in tickers: errs.append("ticker not in the newest edition")
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(d.get("week_of", ""))): errs.append("week_of must be YYYY-MM-DD")
+    if d.get("depth") == "short":
+        for k in ("headline", "tldr", "short_term", "long_term", "news", "zh"):
+            if k not in d: errs.append(f"missing {k}")
+        if errs: return errs
+        if not isinstance(d.get("price"), (int, float)): errs.append("price must be a number")
+        for k in ("short_term", "long_term"):
+            if d[k].get("view") not in VIEWS: errs.append(f"{k}.view must be Bullish/Neutral/Bearish")
+        if not 1 <= len(d["news"]) <= 4: errs.append("short brief needs 1-4 news items")
+        for i, n in enumerate(d["news"]):
+            for k in ("tag", "tone", "title", "text", "source"):
+                if not n.get(k): errs.append(f"news[{i}] missing {k}")
+            if n.get("tone") not in TONES: errs.append(f"news[{i}].tone bad")
+            if n.get("url") and not ok_url(n["url"]): errs.append(f"news[{i}].url bad")
+        z = d["zh"]
+        if len(z.get("news", [])) != len(d["news"]): errs.append("zh.news count differs")
+        for k in ("headline", "tldr", "short_term_text", "long_term_text"):
+            if not z.get(k): errs.append(f"zh.{k} missing")
+        return errs
     for k in ("headline", "tldr", "short_term", "long_term", "news", "analysts", "fundamentals", "products", "catalysts", "zh"):
         if k not in d: errs.append(f"missing {k}")
     if errs: return errs

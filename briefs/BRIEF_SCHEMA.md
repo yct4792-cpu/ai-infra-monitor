@@ -62,3 +62,7 @@ Links: only the article's own https URL as the search result listed it (no googl
 ```
 (No // comments in the real file; it must be valid JSON.)
 Check it with: python3 -I tools/validate_co.py briefs/incoming/<TICKER>.json
+
+
+## Short update (`"depth": "short"`)
+For companies that are not this week's key movers. Required: ticker, week_of, depth, price, price_date, week_change_pct, ytd_pct, headline, tldr, short_term {view,text}, long_term {view,text}, news (1-4 items: tag, tone, title, text, source, url), sources, zh {headline, tldr, short_term_text, long_term_text, news [{tag,title,text}]}. Prices and headlines come from market/latest.json (the free Saturday data job); no extra searching. The app labels it "Short update".

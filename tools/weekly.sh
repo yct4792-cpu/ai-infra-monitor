@@ -17,5 +17,6 @@ for f in "$ROOT"/briefs/incoming/*.json; do
 done
 echo "briefs filed: $ok, failed (left in briefs/incoming): $fail"
 set -e
+[ -f "$ROOT/market/latest.json" ] && python3 -I "$ROOT/tools/apply_market.py" "$ED" || echo "no market data file: prices left as written"
 bash "$ROOT/tools/update.sh" "$ED" "$MODE"
-[ "$MODE" = "-" ] || echo "weekly published $(basename "$ED" .json): $ok briefs"
+[ "$MODE" = "-" ] || echo "weekly published $(basename "$ED" .json): $ok briefs ($(ls "$ROOT"/briefs/*/*.json 2>/dev/null | xargs -r grep -l '"depth": *"short"' | wc -l) short in all weeks)"
