@@ -39,6 +39,7 @@ charts.capex[{label,value,range,note{},src,url,date}], changes[{}], watch[{}], o
 
 ## Rules (yc's)
 - Bottom tab bar and bottom-right corner stay clear of overlays; the template has the padding script from /mnt/project-files/skills/phone-web-app-rules/SKILL.md. Keep it, keep tabs at the bottom, never let content show below the bar. Tab label text stays small (span.lb) and icons have their own class (span.ic).
+- Light view is the default (yc, 24 Dec 2026: the dark view doesn't suit them). A 🌙/☀️ button at the top right, beside EN/中文, switches to dark and is remembered (localStorage `aiinfra-theme`; the head script sets `data-th` on <html> before paint). Colours live in CSS variables (`:root` dark, `:root[data-th=light]` light) and, for SVG, in the JS palette `PAL.light`/`PAL.dark` (`P.*`) and `HEX`/`HEXL` via `getC()`. Any new colour must be added for both themes; never hard-code a colour in an SVG string.
 - Facts carry source and date; scores, stances, trends and "watch" are labelled Claude's view. Research, not advice.
 - No links copied from emails; sources are the article pages actually opened.
 
