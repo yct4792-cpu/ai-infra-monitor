@@ -1,0 +1,2252 @@
+{
+ "id": "2026-12-24",
+ "date": "2026-12-24",
+ "edition": {
+  "en": "Thursday 24 December 2026 · first edition",
+  "zh": "2026年12月24日（周四）· 创刊版"
+ },
+ "headline": {
+  "en": "Memory, optics and cooling lead 2026; power stocks rebound in December while neoclouds face a funding squeeze",
+  "zh": "存储、光通信和冷却领跑2026；电力股12月反弹，新型云厂商面临融资压力"
+ },
+ "summary": {
+  "en": "AI spending is still rising (about $785B of hyperscaler capex in 2026, near $1 trillion in 2027), but the money is flowing unevenly. Suppliers of scarce parts, such as HBM memory, optics and liquid cooling, won the year, while Nvidia, Oracle and the cash-hungry neoclouds fell. Power is the bottleneck that keeps getting bigger.",
+  "zh": "AI投入仍在增长（2026年云厂商资本开支约7,850亿美元，2027年接近1万亿美元），但资金流向不均。HBM存储、光模块和液冷等稀缺环节供应商赢得全年，英伟达、甲骨文和烧钱的新型云厂商下跌。电力是日益扩大的瓶颈。"
+ },
+ "disclaimer": {
+  "en": "Research only, not financial advice. Scores, stances and 'potential boom' calls are Claude's view; facts carry their source and date.",
+  "zh": "仅供研究，不构成投资建议。评分、立场和“潜力爆发”判断为Claude观点；事实均注明来源和日期。"
+ },
+ "kpis": [
+  {
+   "label": {
+    "en": "Hyperscaler capex 2026",
+    "zh": "2026年云厂商资本开支"
+   },
+   "value": "$785B",
+   "note": {
+    "en": "Near $1T in 2027",
+    "zh": "2027年接近1万亿美元"
+   },
+   "src": "Moody's via DatacenterDynamics",
+   "url": "https://datacenterdynamics.com/en/news/moodys-hyperscaler-capex-forecasts-marked-up-by-85bn-to-close-in-on-1trn-by-2027/",
+   "date": "2026"
+  },
+  {
+   "label": {
+    "en": "Data-centre power 2030",
+    "zh": "2030年数据中心用电"
+   },
+   "value": "~1,000 TWh",
+   "note": {
+    "en": "About double today",
+    "zh": "约为目前两倍"
+   },
+   "src": "IEA via Euronews",
+   "url": "https://www.euronews.com/2026/11/19/data-centre-energy-consumption-could-double-by-2030-straining-grids-iea-warns",
+   "date": "2026-11-19"
+  },
+  {
+   "label": {
+    "en": "GE Vernova backlog",
+    "zh": "GE Vernova储备订单"
+   },
+   "value": "$197B",
+   "note": {
+    "en": "Over $200B expected in Q4",
+    "zh": "预计第四季度超2,000亿"
+   },
+   "src": "DatacenterDynamics",
+   "url": "https://www.datacenterdynamics.com/en/news/ge-vernova-order-backlog-hits-197bn-as-data-center-demand-drives-gas-turbine-sales/",
+   "date": "2026-11-02"
+  },
+  {
+   "label": {
+    "en": "Largest AI campus",
+    "zh": "最大AI园区"
+   },
+   "value": "1,246 MW",
+   "note": {
+    "en": "Colossus 2 today",
+    "zh": "Colossus 2当前功率"
+   },
+   "src": "Epoch AI",
+   "url": "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+   "date": "2026-12-22"
+  }
+ ],
+ "sectors": [
+  {
+   "id": "demand",
+   "name": {
+    "en": "AI demand: clouds & labs",
+    "zh": "AI需求：云厂商与模型公司"
+   },
+   "momentum": 68,
+   "trend": "Steady",
+   "view": true,
+   "summary": {
+    "en": "Hyperscalers keep raising 2026 capex (about $785B for the group) and Alphabet says 2027 rises significantly, but their shares lag: Microsoft, Alphabet and Oracle are down for 2026.",
+    "zh": "超大规模云厂商不断上调2026年资本开支（合计约7,850亿美元），Alphabet称2027年还会显著增加；但股价落后：微软、Alphabet和甲骨文2026年均下跌。"
+   },
+   "drivers": [
+    {
+     "en": "Capex nearing $1 trillion in 2027 (Moody's)",
+     "zh": "2027年资本开支接近1万亿美元（穆迪）"
+    },
+    {
+     "en": "Huge contract backlogs: Microsoft RPO $677B, Oracle $664B",
+     "zh": "巨额合同储备：微软RPO 6,770亿美元，甲骨文6,640亿美元"
+    }
+   ],
+   "risks": [
+    {
+     "en": "Investors question returns on spending; Oracle down about 49% in 2026",
+     "zh": "投资者质疑投入回报；甲骨文2026年下跌约49%"
+    },
+    {
+     "en": "Higher component prices eat into budgets",
+     "zh": "零部件涨价挤占预算"
+    }
+   ],
+   "bottleneck": {
+    "en": "Power and chips, not money, limit how fast they can build",
+    "zh": "限制建设速度的是电力和芯片，而不是资金"
+   }
+  },
+  {
+   "id": "compute",
+   "name": {
+    "en": "AI chips & foundry",
+    "zh": "AI芯片与晶圆代工"
+   },
+   "momentum": 66,
+   "trend": "Steady",
+   "view": true,
+   "summary": {
+    "en": "A split year: AMD (+95%) and Marvell (+76%) surged while Nvidia fell about 32% amid a CEO crisis, a board probe and paused China shipments.",
+    "zh": "分化的一年：AMD（+95%）和Marvell（+76%）大涨，英伟达在CEO风波、董事会调查和暂停部分对华出货中下跌约32%。"
+   },
+   "drivers": [
+    {
+     "en": "Custom chips and second-source GPUs gaining share",
+     "zh": "定制芯片和第二供应商GPU份额上升"
+    },
+    {
+     "en": "Hyperscaler capex still rising",
+     "zh": "云厂商资本开支仍在增长"
+    }
+   ],
+   "risks": [
+    {
+     "en": "US export rules and chip-diversion probes",
+     "zh": "美国出口管制和芯片转运调查"
+    },
+    {
+     "en": "Nvidia leadership and legal overhang",
+     "zh": "英伟达管理层与法律不确定性"
+    }
+   ],
+   "bottleneck": {
+    "en": "Advanced packaging and HBM supply",
+    "zh": "先进封装与HBM供应"
+   }
+  },
+  {
+   "id": "memory",
+   "name": {
+    "en": "Memory & storage",
+    "zh": "存储芯片"
+   },
+   "momentum": 86,
+   "trend": "Heating",
+   "view": true,
+   "summary": {
+    "en": "The hottest layer of 2026: HBM pulls capacity from ordinary DRAM, prices jumped, and Micron is up about 158% this year. New fabs arrive from 2027 to 2030.",
+    "zh": "2026年最热的一环：HBM挤占普通DRAM产能，价格大涨，美光今年上涨约158%。新晶圆厂要到2027至2030年陆续投产。"
+   },
+   "drivers": [
+    {
+     "en": "HBM market seen growing from $35B (2025) to $100B (2028), per Micron",
+     "zh": "美光预计HBM市场从350亿美元（2025）增至1,000亿美元（2028）"
+    },
+    {
+     "en": "Shortage across DRAM, NAND and HDD",
+     "zh": "DRAM、NAND和硬盘全面短缺"
+    }
+   ],
+   "risks": [
+    {
+     "en": "Memory is cyclical: new supply could meet an AI slowdown",
+     "zh": "存储具周期性：新产能可能撞上AI放缓"
+    },
+    {
+     "en": "Higher memory prices squeeze PC and phone makers",
+     "zh": "存储涨价挤压PC和手机厂商"
+    }
+   ],
+   "bottleneck": {
+    "en": "New fab capacity, about $15B+ per fab",
+    "zh": "新增晶圆产能，每座厂150亿美元以上"
+   }
+  },
+  {
+   "id": "network",
+   "name": {
+    "en": "Networking & optics",
+    "zh": "网络与光通信"
+   },
+   "momentum": 82,
+   "trend": "Heating",
+   "view": true,
+   "summary": {
+    "en": "Optics is the bandwidth bottleneck of AI clusters. Lumentum, Coherent and Applied Optoelectronics were among the year's biggest winners; Arista is up about 46%.",
+    "zh": "光通信是AI集群的带宽瓶颈。Lumentum、Coherent和Applied Optoelectronics是全年最大赢家之一；Arista上涨约46%。"
+   },
+   "drivers": [
+    {
+     "en": "800G/1.6T optics and optical circuit switches",
+     "zh": "800G/1.6T光模块与光路交换机"
+    },
+    {
+     "en": "Nvidia invested $2B in Coherent",
+     "zh": "英伟达向Coherent投资20亿美元"
+    }
+   ],
+   "risks": [
+    {
+     "en": "Very high valuations after big run-ups",
+     "zh": "大涨后估值很高"
+    },
+    {
+     "en": "Supply limits on lasers could cap shipments",
+     "zh": "激光器供应限制可能压制出货"
+    }
+   ],
+   "bottleneck": {
+    "en": "Laser and optical component capacity",
+    "zh": "激光器与光器件产能"
+   }
+  },
+  {
+   "id": "power",
+   "name": {
+    "en": "Power generation",
+    "zh": "发电"
+   },
+   "momentum": 70,
+   "trend": "Heating",
+   "view": true,
+   "summary": {
+    "en": "Power names fell hard in 2026 (median about -20% to 4 Dec) but rallied in December: GE Vernova +19% and Constellation +21% in the week to 19 Dec, as turbine backlogs and nuclear deals keep growing.",
+    "zh": "电力股2026年大跌（截至12月4日中位数约-20%），但12月反弹：截至12月19日当周GE Vernova涨19%、Constellation涨21%，燃气轮机订单和核电协议持续增长。"
+   },
+   "drivers": [
+    {
+     "en": "GE Vernova backlog $197B, gas pricing per kW up almost 50% vs 2025",
+     "zh": "GE Vernova储备订单1,970亿美元，每千瓦燃机价格较2025年高近50%"
+    },
+    {
+     "en": "Hyperscaler nuclear deals: Meta up to 6.6 GW, Constellation 3,590 MW",
+     "zh": "云厂商核电协议：Meta最多6.6吉瓦，Constellation 3,590兆瓦"
+    }
+   ],
+   "risks": [
+    {
+     "en": "PJM warns of possible outages from summer 2027",
+     "zh": "PJM警告2027年夏季起可能限电"
+    },
+    {
+     "en": "Small-reactor makers years from revenue (Oklo -72%)",
+     "zh": "小型反应堆公司离营收还很远（Oklo -72%）"
+    }
+   ],
+   "bottleneck": {
+    "en": "Gas turbines booked into the 2030s",
+    "zh": "燃气轮机订单已排到2030年代"
+   }
+  },
+  {
+   "id": "grid",
+   "name": {
+    "en": "Grid & electrical",
+    "zh": "电网与电气设备"
+   },
+   "momentum": 74,
+   "trend": "Steady",
+   "view": true,
+   "summary": {
+    "en": "The grid is the slowest part of the chain. The IEA says the world needs about 26 million km of new lines by 2035, and copper, transformers and cables are already short.",
+    "zh": "电网是整条链中最慢的一环。国际能源署称到2035年全球需新增约2,600万公里线路，铜、变压器和电缆已经短缺。"
+   },
+   "drivers": [
+    {
+     "en": "Grid spending seen up 75% over the next decade (IEA)",
+     "zh": "未来十年电网投资预计增长75%（国际能源署）"
+    },
+    {
+     "en": "GE Vernova buying Trench (high-voltage gear) for about $9B",
+     "zh": "GE Vernova以约90亿美元收购高压设备商Trench"
+    }
+   ],
+   "risks": [
+    {
+     "en": "Permits and local backlash slow projects",
+     "zh": "审批和地方反对拖慢项目"
+    },
+    {
+     "en": "Utilities' rate cases cap spending speed",
+     "zh": "电价审批限制投资速度"
+    }
+   ],
+   "bottleneck": {
+    "en": "Transformers and switchgear lead times",
+    "zh": "变压器和开关柜交付周期"
+   }
+  },
+  {
+   "id": "datacenter",
+   "name": {
+    "en": "Data centers & neoclouds",
+    "zh": "数据中心与新型云"
+   },
+   "momentum": 58,
+   "trend": "Cooling",
+   "view": true,
+   "summary": {
+    "en": "Building AI campuses is booming (Colossus 2 at 1.2 GW), but neoclouds burn cash: CoreWeave, Nebius and IREN spent $21.6B in one quarter on $4.9B of revenue, and funding worries hit their shares.",
+    "zh": "AI园区建设火热（Colossus 2达1.2吉瓦），但新型云厂商烧钱严重：CoreWeave、Nebius和IREN一个季度营收49亿美元却投入216亿美元，融资担忧拖累股价。"
+   },
+   "drivers": [
+    {
+     "en": "Campuses heading to 2 GW+ (Microsoft Fairwater Wisconsin, Meta Hyperion)",
+     "zh": "园区迈向2吉瓦以上（微软Fairwater威斯康星、Meta Hyperion）"
+    },
+    {
+     "en": "Dell up about 172% on AI servers",
+     "zh": "戴尔因AI服务器上涨约172%"
+    }
+   ],
+   "risks": [
+    {
+     "en": "Financing crunch: Nscale paused a campus despite Anthropic deals",
+     "zh": "融资紧张：Nscale尽管有Anthropic合同仍暂停园区建设"
+    },
+    {
+     "en": "Rising interest costs",
+     "zh": "利息成本上升"
+    }
+   ],
+   "bottleneck": {
+    "en": "Power hookups and project financing",
+    "zh": "电力接入与项目融资"
+   }
+  },
+  {
+   "id": "cooling",
+   "name": {
+    "en": "Cooling",
+    "zh": "冷却散热"
+   },
+   "momentum": 80,
+   "trend": "Heating",
+   "view": true,
+   "summary": {
+    "en": "AI racks draw 8-10x the power of normal racks, so liquid cooling is now standard. Vertiv's Q3 revenue rose 61% and it raised 2026 guidance to $14.65B.",
+    "zh": "AI机柜功耗是普通机柜的8-10倍，液冷已成标配。Vertiv第三季度营收增长61%，并将2026年指引上调至146.5亿美元。"
+   },
+   "drivers": [
+    {
+     "en": "Cooling market seen growing from $18B to $141B by 2036",
+     "zh": "冷却市场预计从180亿美元增至2036年的1,410亿美元"
+    },
+    {
+     "en": "Vertiv doubling chilled-water capacity by end-2026",
+     "zh": "Vertiv到2026年底将冷水机组产能翻倍"
+    }
+   ],
+   "risks": [
+    {
+     "en": "New entrants and price competition",
+     "zh": "新进入者与价格竞争"
+    },
+    {
+     "en": "Lumpy orders; Vertiv stopped quarterly order reporting",
+     "zh": "订单波动；Vertiv停止披露季度订单"
+    }
+   ],
+   "bottleneck": {
+    "en": "Chiller and coolant-distribution capacity",
+    "zh": "冷水机组与冷却液分配单元产能"
+   }
+  },
+  {
+   "id": "space",
+   "name": {
+    "en": "Space power & orbital compute",
+    "zh": "太空能源与轨道算力"
+   },
+   "momentum": 72,
+   "trend": "Heating",
+   "view": true,
+   "summary": {
+    "en": "Orbital compute moved from slides to demos in 2026: Google's Suncatcher prototype reached orbit, Starcloud ran military workloads, and SpaceX plans its first Starmind compute satellites in 2027.",
+    "zh": "2026年轨道算力从概念走向演示：谷歌Suncatcher原型入轨，Starcloud运行军事任务，SpaceX计划2027年发射首批Starmind算力卫星。"
+   },
+   "drivers": [
+    {
+     "en": "SpaceX IPO raised $75B; FCC approved its 1M-satellite Starmind plan",
+     "zh": "SpaceX上市募资750亿美元；FCC批准其百万颗卫星的Starmind计划"
+    },
+    {
+     "en": "Rocket Lab making silicon solar arrays for gigawatt-scale space data centers",
+     "zh": "Rocket Lab生产用于吉瓦级太空数据中心的硅太阳能阵列"
+    }
+   ],
+   "risks": [
+    {
+     "en": "Launch cost must fall to about $200/kg (Google), likely mid-2030s",
+     "zh": "发射成本需降至约200美元/公斤（谷歌），可能要到2030年代中期"
+    },
+    {
+     "en": "Cooling and radiation in orbit are unsolved at scale",
+     "zh": "太空散热和辐射问题尚未大规模解决"
+    }
+   ],
+   "bottleneck": {
+    "en": "Launch cost per kg",
+    "zh": "每公斤发射成本"
+   }
+  }
+ ],
+ "companies": [
+  {
+   "t": "MSFT",
+   "name": "Microsoft",
+   "sector": "demand",
+   "role": {
+    "en": "Cloud + OpenAI partner",
+    "zh": "云服务与OpenAI合作方"
+   },
+   "stance": "Leader",
+   "score": 74,
+   "fact": {
+    "en": "Commercial RPO $677B (+73%); 2026 capex about $190B",
+    "zh": "商业剩余履约义务6,770亿美元（+73%）；2026年资本开支约1,900亿美元"
+   },
+   "fact_view": false,
+   "ytd": -7.2,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "Motley Fool",
+   "url": "https://fool.com/investing/2026/11/03/microsoft-and-oracle-cant-cool-ai-data-centers-wit",
+   "date": "2026-11-03"
+  },
+  {
+   "t": "GOOGL",
+   "name": "Alphabet",
+   "sector": "demand",
+   "role": {
+    "en": "Cloud, TPUs, Project Suncatcher",
+    "zh": "云服务、TPU、Suncatcher项目"
+   },
+   "stance": "Leader",
+   "score": 76,
+   "fact": {
+    "en": "2026 capex $180-190B; says 2027 capex rises significantly",
+    "zh": "2026年资本开支1,800-1,900亿美元；称2027年将显著增加"
+   },
+   "fact_view": false,
+   "ytd": -12.5,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/magnificent-7-earnings-rush-reveals-ai-spending-surge-with-hyperscaler-capex-set-to-reach-725-billion-in-2026-224901707.html",
+   "date": "2026"
+  },
+  {
+   "t": "AMZN",
+   "name": "Amazon",
+   "sector": "demand",
+   "role": {
+    "en": "AWS + Anthropic partner",
+    "zh": "AWS与Anthropic合作方"
+   },
+   "stance": "Leader",
+   "score": 78,
+   "fact": {
+    "en": "2026 capex approaching $200B; New Carlisle campus with Anthropic at 1,037 MW",
+    "zh": "2026年资本开支接近2,000亿美元；与Anthropic的New Carlisle园区达1,037兆瓦"
+   },
+   "fact_view": false,
+   "ytd": 9.0,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/magnificent-7-earnings-rush-reveals-ai-spending-surge-with-hyperscaler-capex-set-to-reach-725-billion-in-2026-224901707.html",
+   "date": "2026"
+  },
+  {
+   "t": "META",
+   "name": "Meta",
+   "sector": "demand",
+   "role": {
+    "en": "Model lab + giant campuses",
+    "zh": "模型研发与超大园区"
+   },
+   "stance": "Leader",
+   "score": 72,
+   "fact": {
+    "en": "2026 capex $125-145B; nuclear deals could finance up to 6.6 GW",
+    "zh": "2026年资本开支1,250-1,450亿美元；核电协议最多可支持6.6吉瓦"
+   },
+   "fact_view": false,
+   "ytd": -1.6,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/magnificent-7-earnings-rush-reveals-ai-spending-surge-with-hyperscaler-capex-set-to-reach-725-billion-in-2026-224901707.html",
+   "date": "2026"
+  },
+  {
+   "t": "ORCL",
+   "name": "Oracle",
+   "sector": "demand",
+   "role": {
+    "en": "AI cloud for OpenAI and others",
+    "zh": "为OpenAI等提供AI云"
+   },
+   "stance": "Risk",
+   "score": 55,
+   "fact": {
+    "en": "RPO $664B but capex $90-95B this fiscal year; stock down about 49% in 2026",
+    "zh": "剩余履约义务6,640亿美元，但本财年资本开支900-950亿美元；股价2026年跌约49%"
+   },
+   "fact_view": false,
+   "ytd": -49.3,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "Motley Fool",
+   "url": "https://fool.com/investing/2026/11/03/microsoft-and-oracle-cant-cool-ai-data-centers-wit",
+   "date": "2026-11-03"
+  },
+  {
+   "t": "NVDA",
+   "name": "Nvidia",
+   "sector": "compute",
+   "role": {
+    "en": "GPU leader",
+    "zh": "GPU龙头"
+   },
+   "stance": "Watch",
+   "score": 68,
+   "fact": {
+    "en": "Closed $123.62 on 15 Dec, lowest since May 2025; board probing CEO matter; paused some China shipments; median analyst target $230",
+    "zh": "12月15日收于123.62美元，为2025年5月以来最低；董事会调查CEO事件；暂停部分对华出货；分析师目标价中位数230美元"
+   },
+   "fact_view": false,
+   "ytd": -31.9,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "stockanalysis.com",
+   "url": "https://stockanalysis.com/news/nvidia-closes-below-pre-huang-return-price/",
+   "date": "2026-12-15"
+  },
+  {
+   "t": "AMD",
+   "name": "AMD",
+   "sector": "compute",
+   "role": {
+    "en": "No. 2 AI GPU, CPUs",
+    "zh": "第二大AI GPU与CPU"
+   },
+   "stance": "Growing",
+   "score": 82,
+   "fact": {
+    "en": "Up about 95% in 2026 to 10 Dec",
+    "zh": "2026年截至12月10日上涨约95%"
+   },
+   "fact_view": false,
+   "ytd": 94.9,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+   "date": "2026-12-10"
+  },
+  {
+   "t": "AVGO",
+   "name": "Broadcom",
+   "sector": "compute",
+   "role": {
+    "en": "Custom AI chips (ASICs), networking",
+    "zh": "定制AI芯片与网络芯片"
+   },
+   "stance": "Leader",
+   "score": 72,
+   "fact": {
+    "en": "Down about 5% in 2026 to 10 Dec",
+    "zh": "2026年截至12月10日下跌约5%"
+   },
+   "fact_view": false,
+   "ytd": -5.5,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+   "date": "2026-12-10"
+  },
+  {
+   "t": "TSM",
+   "name": "TSMC",
+   "sector": "compute",
+   "role": {
+    "en": "Makes nearly all AI chips",
+    "zh": "几乎所有AI芯片的代工厂"
+   },
+   "stance": "Leader",
+   "score": 76,
+   "fact": {
+    "en": "Up about 7% in 2026 to 10 Dec",
+    "zh": "2026年截至12月10日上涨约7%"
+   },
+   "fact_view": false,
+   "ytd": 7.4,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+   "date": "2026-12-10"
+  },
+  {
+   "t": "MRVL",
+   "name": "Marvell",
+   "sector": "compute",
+   "role": {
+    "en": "Custom chips, optical DSPs",
+    "zh": "定制芯片与光DSP"
+   },
+   "stance": "Growing",
+   "score": 80,
+   "fact": {
+    "en": "Up about 76% in 2026 to 10 Dec",
+    "zh": "2026年截至12月10日上涨约76%"
+   },
+   "fact_view": false,
+   "ytd": 76.0,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+   "date": "2026-12-10"
+  },
+  {
+   "t": "INTC",
+   "name": "Intel",
+   "sector": "compute",
+   "role": {
+    "en": "CPUs, foundry, packaging",
+    "zh": "CPU、代工与封装"
+   },
+   "stance": "Growing",
+   "score": 70,
+   "fact": {
+    "en": "Up about 48% in 2026 to 10 Dec",
+    "zh": "2026年截至12月10日上涨约48%"
+   },
+   "fact_view": false,
+   "ytd": 47.7,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+   "date": "2026-12-10"
+  },
+  {
+   "t": "ARM",
+   "name": "Arm",
+   "sector": "compute",
+   "role": {
+    "en": "CPU designs for AI servers",
+    "zh": "AI服务器CPU架构"
+   },
+   "stance": "Growing",
+   "score": 68,
+   "fact": {
+    "en": "Up about 43% in 2026 to 10 Dec",
+    "zh": "2026年截至12月10日上涨约43%"
+   },
+   "fact_view": false,
+   "ytd": 43.0,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+   "date": "2026-12-10"
+  },
+  {
+   "t": "ASML",
+   "name": "ASML",
+   "sector": "compute",
+   "role": {
+    "en": "Lithography machines",
+    "zh": "光刻机"
+   },
+   "stance": "Leader",
+   "score": 70,
+   "fact": {
+    "en": "Up about 19% in 2026 to 10 Dec",
+    "zh": "2026年截至12月10日上涨约19%"
+   },
+   "fact_view": false,
+   "ytd": 19.3,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+   "date": "2026-12-10"
+  },
+  {
+   "t": "MU",
+   "name": "Micron",
+   "sector": "memory",
+   "role": {
+    "en": "HBM, DRAM, NAND",
+    "zh": "HBM、DRAM、NAND"
+   },
+   "stance": "Leader",
+   "score": 90,
+   "fact": {
+    "en": "Up about 158% in 2026; expects HBM market to reach $100B by 2028",
+    "zh": "2026年上涨约158%；预计HBM市场2028年达1,000亿美元"
+   },
+   "fact_view": false,
+   "ytd": 158.3,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/dram-shortage",
+   "date": "2026-02-10"
+  },
+  {
+   "t": "000660.KS",
+   "name": "SK Hynix",
+   "sector": "memory",
+   "role": {
+    "en": "No. 1 DRAM and HBM supplier",
+    "zh": "DRAM与HBM头号供应商"
+   },
+   "stance": "Leader",
+   "score": 88,
+   "fact": {
+    "en": "Ranked ahead of Samsung and Micron in DRAM; new Cheongju fab 2027, Indiana by end-2028",
+    "zh": "DRAM排名领先三星和美光；清州新厂2027年、印第安纳厂2028年底投产"
+   },
+   "fact_view": false,
+   "src": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/dram-shortage",
+   "date": "2026-02-10"
+  },
+  {
+   "t": "005930.KS",
+   "name": "Samsung",
+   "sector": "memory",
+   "role": {
+    "en": "DRAM, HBM, foundry",
+    "zh": "DRAM、HBM与代工"
+   },
+   "stance": "Growing",
+   "score": 74,
+   "fact": {
+    "en": "Pyeongtaek memory plant due 2028",
+    "zh": "平泽存储工厂2028年投产"
+   },
+   "fact_view": false,
+   "src": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/dram-shortage",
+   "date": "2026-02-10"
+  },
+  {
+   "t": "WDC",
+   "name": "Western Digital",
+   "sector": "memory",
+   "role": {
+    "en": "Hard drives for AI data",
+    "zh": "AI数据硬盘"
+   },
+   "stance": "Growing",
+   "score": 76,
+   "fact": {
+    "en": "Top of Insider Monkey's 2026 best data-center stocks list (updated 19 Aug)",
+    "zh": "位列Insider Monkey 2026年最佳数据中心股榜首（8月19日更新）"
+   },
+   "fact_view": false,
+   "src": "Insider Monkey",
+   "url": "https://www.insidermonkey.com/blog/10-best-performing-data-center-stocks-so-far-in-2026-1766268/",
+   "date": "2026-08-19"
+  },
+  {
+   "t": "SNDK",
+   "name": "SanDisk",
+   "sector": "memory",
+   "role": {
+    "en": "NAND flash for AI storage",
+    "zh": "AI存储用NAND闪存"
+   },
+   "stance": "Potential boom",
+   "score": 74,
+   "fact": {
+    "en": "NAND is part of the 2026 memory shortage (view: pricing power while it lasts)",
+    "zh": "NAND属于2026年存储短缺的一部分（观点：短缺期间具备定价权）"
+   },
+   "fact_view": true
+  },
+  {
+   "t": "ANET",
+   "name": "Arista",
+   "sector": "network",
+   "role": {
+    "en": "AI data-center switches",
+    "zh": "AI数据中心交换机"
+   },
+   "stance": "Leader",
+   "score": 80,
+   "fact": {
+    "en": "Up about 46% in 2026 to 10 Dec",
+    "zh": "2026年截至12月10日上涨约46%"
+   },
+   "fact_view": false,
+   "ytd": 46.4,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+   "date": "2026-12-10"
+  },
+  {
+   "t": "LITE",
+   "name": "Lumentum",
+   "sector": "network",
+   "role": {
+    "en": "Lasers, optical circuit switches",
+    "zh": "激光器与光路交换机"
+   },
+   "stance": "Growing",
+   "score": 86,
+   "fact": {
+    "en": "Fiscal Q2 revenue $665.5M (+66%); optical circuit switch backlog over $400M; up 166% YTD by 12 May",
+    "zh": "财年第二季度营收6.655亿美元（+66%）；光路交换机储备超4亿美元；截至5月12日年内涨166%"
+   },
+   "fact_view": false,
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/news/optics-stock-dominated-2026-applied-190755501.html",
+   "date": "2026-05-12"
+  },
+  {
+   "t": "COHR",
+   "name": "Coherent",
+   "sector": "network",
+   "role": {
+    "en": "Optical transceivers",
+    "zh": "光模块"
+   },
+   "stance": "Growing",
+   "score": 80,
+   "fact": {
+    "en": "Fiscal Q3 revenue $1.806B (+21%); $2B investment from Nvidia",
+    "zh": "财年第三季度营收18.06亿美元（+21%）；获英伟达20亿美元投资"
+   },
+   "fact_view": false,
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/news/optics-stock-dominated-2026-applied-190755501.html",
+   "date": "2026-05-12"
+  },
+  {
+   "t": "AAOI",
+   "name": "Applied Optoelectronics",
+   "sector": "network",
+   "role": {
+    "en": "Data-center transceivers",
+    "zh": "数据中心光模块"
+   },
+   "stance": "Potential boom",
+   "score": 78,
+   "fact": {
+    "en": "Q1 revenue $151M (+51%); up 441% YTD by 12 May; full year could top $1B",
+    "zh": "第一季度营收1.51亿美元（+51%）；截至5月12日年内涨441%；全年营收或超10亿美元"
+   },
+   "fact_view": false,
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/news/optics-stock-dominated-2026-applied-190755501.html",
+   "date": "2026-05-12"
+  },
+  {
+   "t": "CIEN",
+   "name": "Ciena",
+   "sector": "network",
+   "role": {
+    "en": "Optical networking between data centers",
+    "zh": "数据中心间光网络"
+   },
+   "stance": "Growing",
+   "score": 66,
+   "fact": {
+    "en": "Roughly flat in 2026 to 10 Dec after a strong first half",
+    "zh": "上半年强势后，2026年截至12月10日基本持平"
+   },
+   "fact_view": false,
+   "ytd": 0.6,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+   "date": "2026-12-10"
+  },
+  {
+   "t": "CRDO",
+   "name": "Credo",
+   "sector": "network",
+   "role": {
+    "en": "Copper and optical connectivity chips",
+    "zh": "铜缆与光互连芯片"
+   },
+   "stance": "Potential boom",
+   "score": 74,
+   "fact": {
+    "en": "Short-reach links inside AI racks (view)",
+    "zh": "AI机柜内短距离互连（观点）"
+   },
+   "fact_view": true
+  },
+  {
+   "t": "ALAB",
+   "name": "Astera Labs",
+   "sector": "network",
+   "role": {
+    "en": "PCIe/CXL connectivity chips",
+    "zh": "PCIe/CXL互连芯片"
+   },
+   "stance": "Potential boom",
+   "score": 72,
+   "fact": {
+    "en": "Connectivity inside AI servers (view)",
+    "zh": "AI服务器内部互连（观点）"
+   },
+   "fact_view": true
+  },
+  {
+   "t": "GEV",
+   "name": "GE Vernova",
+   "sector": "power",
+   "role": {
+    "en": "Gas turbines, grid gear",
+    "zh": "燃气轮机与电网设备"
+   },
+   "stance": "Leader",
+   "score": 88,
+   "fact": {
+    "en": "Backlog $197B, expects over $200B in Q4; Q3 orders +96% to $29B",
+    "zh": "储备订单1,970亿美元，预计第四季度超2,000亿；第三季度订单增96%至290亿美元"
+   },
+   "fact_view": false,
+   "ytd": 25.1,
+   "ytd_src": {
+    "src": "24/7 Wall St",
+    "url": "https://247wallst.com/investing/2026/12/21/ai-power-stocks-are-roaring-back-ge-vernova-is-still-30-off-its-high/",
+    "date": "2026-12-21"
+   },
+   "src": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/12/21/ai-power-stocks-are-roaring-back-ge-vernova-is-still-30-off-its-high/",
+   "date": "2026-12-21"
+  },
+  {
+   "t": "CEG",
+   "name": "Constellation Energy",
+   "sector": "power",
+   "role": {
+    "en": "Largest US nuclear fleet",
+    "zh": "美国最大核电机组运营商"
+   },
+   "stance": "Leader",
+   "score": 76,
+   "fact": {
+    "en": "3,590 MW hyperscaler deal; up 21% in the week to 19 Dec",
+    "zh": "与云厂商签订3,590兆瓦协议；截至12月19日当周上涨21%"
+   },
+   "fact_view": false,
+   "ytd": -29.8,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-median-ai-power-stock-down-20-in-2026-chips-down-5-3/",
+    "date": "2026-12-04"
+   },
+   "src": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/12/21/ai-power-stocks-are-roaring-back-ge-vernova-is-still-30-off-its-high/",
+   "date": "2026-12-21"
+  },
+  {
+   "t": "VST",
+   "name": "Vistra",
+   "sector": "power",
+   "role": {
+    "en": "Gas + nuclear generator",
+    "zh": "燃气与核电发电商"
+   },
+   "stance": "Growing",
+   "score": 72,
+   "fact": {
+    "en": "433 MW of nuclear uprates for Meta (early 2030s)",
+    "zh": "为Meta提供433兆瓦核电增容（2030年代初）"
+   },
+   "fact_view": false,
+   "ytd": -20.0,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-median-ai-power-stock-down-20-in-2026-chips-down-5-3/",
+    "date": "2026-12-04"
+   },
+   "src": "American Nuclear Society",
+   "url": "https://www.ans.org/news/2026-01-12/article-7666/meta-strikes-deals-with-vistra-oklo-terrapower/",
+   "date": "2026-01-12"
+  },
+  {
+   "t": "TLN",
+   "name": "Talen Energy",
+   "sector": "power",
+   "role": {
+    "en": "Nuclear and gas, PJM",
+    "zh": "PJM区域核电与燃气"
+   },
+   "stance": "Growing",
+   "score": 74,
+   "fact": {
+    "en": "Only 8.2% below its record as of 19 Dec",
+    "zh": "截至12月19日距历史高点仅8.2%"
+   },
+   "fact_view": false,
+   "ytd": 1.6,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-median-ai-power-stock-down-20-in-2026-chips-down-5-3/",
+    "date": "2026-12-04"
+   },
+   "src": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/12/21/ai-power-stocks-are-roaring-back-ge-vernova-is-still-30-off-its-high/",
+   "date": "2026-12-21"
+  },
+  {
+   "t": "NRG",
+   "name": "NRG Energy",
+   "sector": "power",
+   "role": {
+    "en": "Texas and East power",
+    "zh": "德州与东部电力"
+   },
+   "stance": "Watch",
+   "score": 64,
+   "fact": {
+    "en": "Up 10.7% in the week to 19 Dec",
+    "zh": "截至12月19日当周上涨10.7%"
+   },
+   "fact_view": false,
+   "src": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/12/21/ai-power-stocks-are-roaring-back-ge-vernova-is-still-30-off-its-high/",
+   "date": "2026-12-21"
+  },
+  {
+   "t": "BE",
+   "name": "Bloom Energy",
+   "sector": "power",
+   "role": {
+    "en": "On-site fuel cells for data centers",
+    "zh": "数据中心现场燃料电池"
+   },
+   "stance": "Potential boom",
+   "score": 80,
+   "fact": {
+    "en": "Up 21% in the week to 19 Dec, still 38.5% below record",
+    "zh": "截至12月19日当周上涨21%，仍低于历史高点38.5%"
+   },
+   "fact_view": false,
+   "src": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/12/21/ai-power-stocks-are-roaring-back-ge-vernova-is-still-30-off-its-high/",
+   "date": "2026-12-21"
+  },
+  {
+   "t": "OKLO",
+   "name": "Oklo",
+   "sector": "power",
+   "role": {
+    "en": "Small fast reactors",
+    "zh": "小型快堆"
+   },
+   "stance": "Potential boom",
+   "score": 58,
+   "fact": {
+    "en": "Up to 1.2 GW campus for Meta in Pike County, Ohio, online as early as 2030",
+    "zh": "为Meta在俄亥俄州派克县建设最多1.2吉瓦园区，最早2030年投运"
+   },
+   "fact_view": false,
+   "ytd": -72.5,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-median-ai-power-stock-down-20-in-2026-chips-down-5-3/",
+    "date": "2026-12-04"
+   },
+   "src": "American Nuclear Society",
+   "url": "https://www.ans.org/news/2026-01-12/article-7666/meta-strikes-deals-with-vistra-oklo-terrapower/",
+   "date": "2026-01-12"
+  },
+  {
+   "t": "TerraPower",
+   "name": "TerraPower (private)",
+   "sector": "power",
+   "role": {
+    "en": "Natrium sodium reactors",
+    "zh": "Natrium钠冷堆"
+   },
+   "stance": "Potential boom",
+   "score": 70,
+   "fact": {
+    "en": "Meta deal for up to 8 Natrium units: 2.8 GW plus 1.2 GW storage",
+    "zh": "Meta协议最多8台Natrium机组：2.8吉瓦发电加1.2吉瓦储能"
+   },
+   "fact_view": false,
+   "src": "American Nuclear Society",
+   "url": "https://www.ans.org/news/2026-01-12/article-7666/meta-strikes-deals-with-vistra-oklo-terrapower/",
+   "date": "2026-01-12"
+  },
+  {
+   "t": "ETN",
+   "name": "Eaton",
+   "sector": "grid",
+   "role": {
+    "en": "Switchgear, UPS, power distribution",
+    "zh": "开关柜、UPS与配电"
+   },
+   "stance": "Leader",
+   "score": 78,
+   "fact": {
+    "en": "Supplies the electrical room of AI data centers (view)",
+    "zh": "为AI数据中心提供电气设备（观点）"
+   },
+   "fact_view": true
+  },
+  {
+   "t": "PWR",
+   "name": "Quanta Services",
+   "sector": "grid",
+   "role": {
+    "en": "Builds transmission lines and substations",
+    "zh": "建设输电线路与变电站"
+   },
+   "stance": "Growing",
+   "score": 80,
+   "fact": {
+    "en": "Direct beneficiary of the IEA's 26M km grid build-out need (view)",
+    "zh": "直接受益于国际能源署所说的2,600万公里电网建设需求（观点）"
+   },
+   "fact_view": true
+  },
+  {
+   "t": "ENR.DE",
+   "name": "Siemens Energy",
+   "sector": "grid",
+   "role": {
+    "en": "Turbines, transformers, HVDC",
+    "zh": "燃机、变压器与直流输电"
+   },
+   "stance": "Growing",
+   "score": 76,
+   "fact": {
+    "en": "Transformers are short worldwide (IEA); key supplier (view)",
+    "zh": "全球变压器短缺（国际能源署）；关键供应商（观点）"
+   },
+   "fact_view": true
+  },
+  {
+   "t": "SU.PA",
+   "name": "Schneider Electric",
+   "sector": "grid",
+   "role": {
+    "en": "Electrical gear and cooling",
+    "zh": "电气设备与冷却"
+   },
+   "stance": "Leader",
+   "score": 74,
+   "fact": {
+    "en": "Covers both power distribution and liquid cooling (view)",
+    "zh": "同时覆盖配电与液冷（观点）"
+   },
+   "fact_view": true
+  },
+  {
+   "t": "CMI",
+   "name": "Cummins",
+   "sector": "grid",
+   "role": {
+    "en": "Backup generators",
+    "zh": "备用发电机"
+   },
+   "stance": "Growing",
+   "score": 70,
+   "fact": {
+    "en": "On Insider Monkey's 2026 best data-center stocks list (updated 19 Aug)",
+    "zh": "入选Insider Monkey 2026年最佳数据中心股（8月19日更新）"
+   },
+   "fact_view": false,
+   "src": "Insider Monkey",
+   "url": "https://www.insidermonkey.com/blog/10-best-performing-data-center-stocks-so-far-in-2026-1766268/",
+   "date": "2026-08-19"
+  },
+  {
+   "t": "POWI",
+   "name": "Power Integrations",
+   "sector": "grid",
+   "role": {
+    "en": "Power-conversion chips",
+    "zh": "电源转换芯片"
+   },
+   "stance": "Watch",
+   "score": 62,
+   "fact": {
+    "en": "On Insider Monkey's 2026 best data-center stocks list (updated 19 Aug)",
+    "zh": "入选Insider Monkey 2026年最佳数据中心股（8月19日更新）"
+   },
+   "fact_view": false,
+   "src": "Insider Monkey",
+   "url": "https://www.insidermonkey.com/blog/10-best-performing-data-center-stocks-so-far-in-2026-1766268/",
+   "date": "2026-08-19"
+  },
+  {
+   "t": "DELL",
+   "name": "Dell",
+   "sector": "datacenter",
+   "role": {
+    "en": "AI servers and racks",
+    "zh": "AI服务器与机柜"
+   },
+   "stance": "Leader",
+   "score": 84,
+   "fact": {
+    "en": "Up about 172% in 2026 to 10 Dec, the best of 28 AI stocks tracked",
+    "zh": "2026年截至12月10日上涨约172%，在28只AI股中居首"
+   },
+   "fact_view": false,
+   "ytd": 171.8,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+   "date": "2026-12-10"
+  },
+  {
+   "t": "CRWV",
+   "name": "CoreWeave",
+   "sector": "datacenter",
+   "role": {
+    "en": "Largest neocloud (GPU cloud)",
+    "zh": "最大新型GPU云"
+   },
+   "stance": "Risk",
+   "score": 62,
+   "fact": {
+    "en": "Q3 revenue $3.66B (+168%), backlog about $132.5B, but free cash flow -$7.47B",
+    "zh": "第三季度营收36.6亿美元（+168%），储备约1,325亿美元，但自由现金流-74.7亿美元"
+   },
+   "fact_view": false,
+   "ytd": -36.7,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/12/11/coreweave-nebius-and-iren-which-ai-cloud-stock-is-most-vulnerable-to-the-financing-crunch/",
+   "date": "2026-12-11"
+  },
+  {
+   "t": "NBIS",
+   "name": "Nebius",
+   "sector": "datacenter",
+   "role": {
+    "en": "Neocloud, Europe and US",
+    "zh": "欧美新型云"
+   },
+   "stance": "Growing",
+   "score": 78,
+   "fact": {
+    "en": "Q3 revenue $980.8M (+571%); guides 2027 revenue $12-13B",
+    "zh": "第三季度营收9.808亿美元（+571%）；2027年营收指引120-130亿美元"
+   },
+   "fact_view": false,
+   "ytd": 37.0,
+   "ytd_src": {
+    "src": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/neocloud-stocks-emerge-from-bloodbath-in-december-have-ai-cloud-fears-eased/cN54ponR9rl",
+    "date": "2026-12-04"
+   },
+   "src": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/12/11/coreweave-nebius-and-iren-which-ai-cloud-stock-is-most-vulnerable-to-the-financing-crunch/",
+   "date": "2026-12-11"
+  },
+  {
+   "t": "IREN",
+   "name": "IREN",
+   "sector": "datacenter",
+   "role": {
+    "en": "Ex-bitcoin miner turned AI cloud",
+    "zh": "比特币矿企转型AI云"
+   },
+   "stance": "Risk",
+   "score": 50,
+   "fact": {
+    "en": "About 40% of remaining fiscal 2027 capex not yet funded",
+    "zh": "剩余2027财年资本开支约40%尚未落实资金"
+   },
+   "fact_view": false,
+   "ytd": -57.0,
+   "ytd_src": {
+    "src": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/neocloud-stocks-emerge-from-bloodbath-in-december-have-ai-cloud-fears-eased/cN54ponR9rl",
+    "date": "2026-12-04"
+   },
+   "src": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/12/11/coreweave-nebius-and-iren-which-ai-cloud-stock-is-most-vulnerable-to-the-financing-crunch/",
+   "date": "2026-12-11"
+  },
+  {
+   "t": "EQIX",
+   "name": "Equinix",
+   "sector": "datacenter",
+   "role": {
+    "en": "Largest data-center REIT",
+    "zh": "最大数据中心REIT"
+   },
+   "stance": "Leader",
+   "score": 66,
+   "fact": {
+    "en": "On Insider Monkey's 2026 best data-center stocks list (updated 19 Aug)",
+    "zh": "入选Insider Monkey 2026年最佳数据中心股（8月19日更新）"
+   },
+   "fact_view": false,
+   "src": "Insider Monkey",
+   "url": "https://www.insidermonkey.com/blog/10-best-performing-data-center-stocks-so-far-in-2026-1766268/",
+   "date": "2026-08-19"
+  },
+  {
+   "t": "DLR",
+   "name": "Digital Realty",
+   "sector": "datacenter",
+   "role": {
+    "en": "Data-center REIT",
+    "zh": "数据中心REIT"
+   },
+   "stance": "Growing",
+   "score": 64,
+   "fact": {
+    "en": "On Insider Monkey's 2026 best data-center stocks list (updated 19 Aug)",
+    "zh": "入选Insider Monkey 2026年最佳数据中心股（8月19日更新）"
+   },
+   "fact_view": false,
+   "src": "Insider Monkey",
+   "url": "https://www.insidermonkey.com/blog/10-best-performing-data-center-stocks-so-far-in-2026-1766268/",
+   "date": "2026-08-19"
+  },
+  {
+   "t": "SMCI",
+   "name": "Supermicro",
+   "sector": "datacenter",
+   "role": {
+    "en": "AI servers",
+    "zh": "AI服务器"
+   },
+   "stance": "Watch",
+   "score": 52,
+   "fact": {
+    "en": "Down about 22% in 2026 to 10 Dec",
+    "zh": "2026年截至12月10日下跌约22%"
+   },
+   "fact_view": false,
+   "ytd": -21.6,
+   "ytd_src": {
+    "src": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+    "date": "2026-12-10"
+   },
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+   "date": "2026-12-10"
+  },
+  {
+   "t": "VRT",
+   "name": "Vertiv",
+   "sector": "cooling",
+   "role": {
+    "en": "Liquid cooling + power for AI racks",
+    "zh": "AI机柜液冷与电源"
+   },
+   "stance": "Leader",
+   "score": 90,
+   "fact": {
+    "en": "Q3 revenue $4.3B (+61%), organic orders +100%, 2026 guide raised to $14.65B",
+    "zh": "第三季度营收43亿美元（+61%），有机订单+100%，2026年指引上调至146.5亿美元"
+   },
+   "fact_view": false,
+   "src": "Motley Fool",
+   "url": "https://fool.com/investing/2026/11/03/microsoft-and-oracle-cant-cool-ai-data-centers-wit",
+   "date": "2026-11-03"
+  },
+  {
+   "t": "MOD",
+   "name": "Modine",
+   "sector": "cooling",
+   "role": {
+    "en": "Chillers and data-center cooling",
+    "zh": "冷水机组与数据中心冷却"
+   },
+   "stance": "Growing",
+   "score": 74,
+   "fact": {
+    "en": "Pure-play cooling maker with a fast-growing data-center unit (view)",
+    "zh": "专注冷却，数据中心业务快速增长（观点）"
+   },
+   "fact_view": true
+  },
+  {
+   "t": "NVT",
+   "name": "nVent",
+   "sector": "cooling",
+   "role": {
+    "en": "Liquid-cooling racks and CDUs",
+    "zh": "液冷机柜与冷却液分配单元"
+   },
+   "stance": "Potential boom",
+   "score": 72,
+   "fact": {
+    "en": "Modular liquid-cooling systems for AI racks (view)",
+    "zh": "面向AI机柜的模块化液冷系统（观点）"
+   },
+   "fact_view": true
+  },
+  {
+   "t": "TT",
+   "name": "Trane Technologies",
+   "sector": "cooling",
+   "role": {
+    "en": "Chillers, HVAC",
+    "zh": "冷水机组与暖通"
+   },
+   "stance": "Growing",
+   "score": 68,
+   "fact": {
+    "en": "Large chiller supplier to data centers (view)",
+    "zh": "数据中心大型冷水机组供应商（观点）"
+   },
+   "fact_view": true
+  },
+  {
+   "t": "JCI",
+   "name": "Johnson Controls",
+   "sector": "cooling",
+   "role": {
+    "en": "Chillers, building systems",
+    "zh": "冷水机组与楼宇系统"
+   },
+   "stance": "Watch",
+   "score": 64,
+   "fact": {
+    "en": "Data-center chillers are a growing share (view)",
+    "zh": "数据中心冷水机组占比上升（观点）"
+   },
+   "fact_view": true
+  },
+  {
+   "t": "SPCX",
+   "name": "SpaceX",
+   "sector": "space",
+   "role": {
+    "en": "Launch + Starmind orbital compute",
+    "zh": "发射与Starmind轨道算力"
+   },
+   "stance": "Potential boom",
+   "score": 76,
+   "fact": {
+    "en": "June IPO raised $75B; FCC approved 1M-satellite Starmind; first satellites 2027 with Nvidia's Kyber Galaxy rack",
+    "zh": "6月上市募资750亿美元；FCC批准百万颗Starmind卫星；首批2027年发射，搭载英伟达Kyber Galaxy机架"
+   },
+   "fact_view": false,
+   "src": "Payload",
+   "url": "https://payloadspace.com/2026-wrapped-orbital-data-centers/",
+   "date": "2026-12-21"
+  },
+  {
+   "t": "RKLB",
+   "name": "Rocket Lab",
+   "sector": "space",
+   "role": {
+    "en": "Rockets + space solar arrays",
+    "zh": "火箭与太空太阳能阵列"
+   },
+   "stance": "Potential boom",
+   "score": 74,
+   "fact": {
+    "en": "Silicon solar arrays for gigawatt-scale space data centers; market cap $28.7B (20 Nov)",
+    "zh": "用于吉瓦级太空数据中心的硅太阳能阵列；市值287亿美元（11月20日）"
+   },
+   "fact_view": false,
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/investing/2026/06/19/4-ai-space-stocks-to-load-up-on-while-spacex-gets/",
+   "date": "2026-06-19"
+  },
+  {
+   "t": "PL",
+   "name": "Planet Labs",
+   "sector": "space",
+   "role": {
+    "en": "Satellite builder, imagery",
+    "zh": "卫星制造与遥感"
+   },
+   "stance": "Growing",
+   "score": 66,
+   "fact": {
+    "en": "Building satellites for Google's 2027 Suncatcher laser-link test",
+    "zh": "为谷歌2027年Suncatcher激光链路测试制造卫星"
+   },
+   "fact_view": false,
+   "src": "Payload",
+   "url": "https://payloadspace.com/2026-wrapped-orbital-data-centers/",
+   "date": "2026-12-21"
+  },
+  {
+   "t": "RDW",
+   "name": "Redwire",
+   "sector": "space",
+   "role": {
+    "en": "Space solar arrays",
+    "zh": "太空太阳能阵列"
+   },
+   "stance": "Watch",
+   "score": 52,
+   "fact": {
+    "en": "Solar arrays for a classified national security mission with Moog",
+    "zh": "与Moog合作为机密国家安全任务提供太阳能阵列"
+   },
+   "fact_view": false,
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/investing/2026/06/19/4-ai-space-stocks-to-load-up-on-while-spacex-gets/",
+   "date": "2026-06-19"
+  },
+  {
+   "t": "Starcloud",
+   "name": "Starcloud (private)",
+   "sector": "space",
+   "role": {
+    "en": "Orbital data centers with Nvidia GPUs",
+    "zh": "搭载英伟达GPU的轨道数据中心"
+   },
+   "stance": "Potential boom",
+   "score": 72,
+   "fact": {
+    "en": "Raised $250M at $2.3B in August with Nvidia; Starcloud-2 (8 kW) launches early 2027",
+    "zh": "8月在英伟达参与下以23亿美元估值融资2.5亿美元；Starcloud-2（8千瓦）2027年初发射"
+   },
+   "fact_view": false,
+   "src": "Payload",
+   "url": "https://payloadspace.com/2026-wrapped-orbital-data-centers/",
+   "date": "2026-12-21"
+  },
+  {
+   "t": "Cowboy Space",
+   "name": "Cowboy Space (private)",
+   "sector": "space",
+   "role": {
+    "en": "Space power beaming + compute",
+    "zh": "太空无线输电与算力"
+   },
+   "stance": "Potential boom",
+   "score": 64,
+   "fact": {
+    "en": "Raised $275M at $2B; beamed power to the ground in a 2026 demo",
+    "zh": "以20亿美元估值融资2.75亿美元；2026年演示向地面输电"
+   },
+   "fact_view": false,
+   "src": "Payload",
+   "url": "https://payloadspace.com/2026-wrapped-orbital-data-centers/",
+   "date": "2026-12-21"
+  }
+ ],
+ "news": [
+  {
+   "sector": "power",
+   "date": "2026-12-21",
+   "title": {
+    "en": "AI power stocks roar back",
+    "zh": "AI电力股强势反弹"
+   },
+   "body": {
+    "en": "GE Vernova rose 19.4% in the week to 19 Dec and Constellation 21.1%, helped by a report that Anthropic is seeking about $17B of debt for AI chips. GE Vernova is still about 30% below its record.",
+    "zh": "截至12月19日当周GE Vernova上涨19.4%、Constellation上涨21.1%，受Anthropic拟借约170亿美元购买AI芯片的报道推动。GE Vernova仍低于历史高点约30%。"
+   },
+   "src": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/12/21/ai-power-stocks-are-roaring-back-ge-vernova-is-still-30-off-its-high/"
+  },
+  {
+   "sector": "power",
+   "date": "2026-11-02",
+   "title": {
+    "en": "GE Vernova backlog hits $197B",
+    "zh": "GE Vernova储备订单达1,970亿美元"
+   },
+   "body": {
+    "en": "Orders rose 96%; about 20% of its gas customers are data centers. Gas pricing per kW for 2026 is almost 50% above 2025, and it expects at least 130 GW under contract by year-end.",
+    "zh": "订单增长96%；约20%的燃气客户是数据中心。2026年每千瓦燃机价格比2025年高近50%，预计年底签约量至少130吉瓦。"
+   },
+   "src": "DatacenterDynamics",
+   "url": "https://www.datacenterdynamics.com/en/news/ge-vernova-order-backlog-hits-197bn-as-data-center-demand-drives-gas-turbine-sales/"
+  },
+  {
+   "sector": "power",
+   "date": "2026-11-23",
+   "title": {
+    "en": "Nvidia CEO's return lifts power names",
+    "zh": "英伟达CEO回归带动电力股"
+   },
+   "body": {
+    "en": "Nvidia's board brought Jensen Huang back after an 11-day exit. Nvidia jumped over 30%, Bloom Energy 22%, GE Vernova 9.1% and Vistra 8.3% that day.",
+    "zh": "英伟达董事会在黄仁勋离任11天后让其回归。当天英伟达涨超30%，Bloom Energy涨22%，GE Vernova涨9.1%，Vistra涨8.3%。"
+   },
+   "src": "TipRanks",
+   "url": "https://www.tipranks.com/news/ai-power-stocks-rally-hard-as-jensen-huangs-nvidia-return-sparks-energy-rally"
+  },
+  {
+   "sector": "compute",
+   "date": "2026-12-15",
+   "title": {
+    "en": "Nvidia falls to a 19-month low",
+    "zh": "英伟达跌至19个月低点"
+   },
+   "body": {
+    "en": "Shares closed at $123.62, below the price before Huang's return. The board is investigating whether his relationship with a former executive of a firm under US chip-diversion investigation broke law or policy. 52 of 64 analysts still rate it buy.",
+    "zh": "股价收于123.62美元，低于黄仁勋回归前水平。董事会正调查其与一家涉嫌芯片转运公司前高管的关系是否违法或违规。64位分析师中仍有52位给予买入评级。"
+   },
+   "src": "stockanalysis.com",
+   "url": "https://stockanalysis.com/news/nvidia-closes-below-pre-huang-return-price/"
+  },
+  {
+   "sector": "compute",
+   "date": "2026-12-10",
+   "title": {
+    "en": "AI stocks split in 2026",
+    "zh": "2026年AI股票严重分化"
+   },
+   "body": {
+    "en": "Of 28 AI stocks, Dell (+172%), Micron (+158%) and AMD (+95%) led, while Oracle (-49%), CoreWeave (-37%) and Nvidia (-32%) lagged.",
+    "zh": "在28只AI股票中，戴尔（+172%）、美光（+158%）和AMD（+95%）领涨，甲骨文（-49%）、CoreWeave（-37%）和英伟达（-32%）落后。"
+   },
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/"
+  },
+  {
+   "sector": "datacenter",
+   "date": "2026-12-11",
+   "title": {
+    "en": "Neocloud financing crunch",
+    "zh": "新型云厂商融资紧张"
+   },
+   "body": {
+    "en": "CoreWeave, Nebius and IREN spent $21.6B on capex in the September quarter against $4.9B of revenue. Nscale paused its West Virginia campus for lack of binding financing despite Anthropic agreements worth up to $44.6B.",
+    "zh": "CoreWeave、Nebius和IREN九月季度资本开支216亿美元，营收仅49亿美元。Nscale虽有价值最高446亿美元的Anthropic协议，但因缺乏有约束力的融资暂停西弗吉尼亚园区。"
+   },
+   "src": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/12/11/coreweave-nebius-and-iren-which-ai-cloud-stock-is-most-vulnerable-to-the-financing-crunch/"
+  },
+  {
+   "sector": "datacenter",
+   "date": "2026-12-04",
+   "title": {
+    "en": "Neoclouds bounce in early December",
+    "zh": "新型云股票12月初反弹"
+   },
+   "body": {
+    "en": "CoreWeave rose about 24% in a week after pricing a $4.3B investment-grade loan tied to a Meta contract; Nebius rose 28% and won Snowflake as a customer.",
+    "zh": "CoreWeave在完成与Meta合同挂钩的43亿美元投资级贷款后一周上涨约24%；Nebius上涨28%并赢得Snowflake客户。"
+   },
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/neocloud-stocks-emerge-from-bloodbath-in-december-have-ai-cloud-fears-eased/cN54ponR9rl"
+  },
+  {
+   "sector": "datacenter",
+   "date": "2026-12-22",
+   "title": {
+    "en": "Colossus 2 is the largest AI campus",
+    "zh": "Colossus 2成为最大AI园区"
+   },
+   "body": {
+    "en": "Epoch AI lists Colossus 2 at 1,246 MW today, then Anthropic-Amazon New Carlisle (1,037 MW), Meta Prometheus (833 MW) and Stargate Abilene (824 MW). Microsoft Fairwater Wisconsin is planned at 2.35 GW by 2030.",
+    "zh": "Epoch AI列出Colossus 2目前1,246兆瓦，其次是Anthropic-亚马逊New Carlisle（1,037兆瓦）、Meta Prometheus（833兆瓦）和Stargate Abilene（824兆瓦）。微软Fairwater威斯康星计划2030年达2.35吉瓦。"
+   },
+   "src": "Epoch AI",
+   "url": "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity"
+  },
+  {
+   "sector": "cooling",
+   "date": "2026-11-03",
+   "title": {
+    "en": "Vertiv's growth accelerates",
+    "zh": "Vertiv增长加速"
+   },
+   "body": {
+    "en": "Q3 revenue rose 61% to $4.3B with organic orders up 100%. It raised 2026 revenue guidance to $14.65B and plans to double chilled-water cooling capacity by end-2026.",
+    "zh": "第三季度营收增长61%至43亿美元，有机订单增长100%。2026年营收指引上调至146.5亿美元，计划到2026年底将冷水机组产能翻倍。"
+   },
+   "src": "Motley Fool",
+   "url": "https://fool.com/investing/2026/11/03/microsoft-and-oracle-cant-cool-ai-data-centers-wit"
+  },
+  {
+   "sector": "demand",
+   "date": "2026",
+   "title": {
+    "en": "Hyperscaler capex near $1 trillion by 2027",
+    "zh": "云厂商资本开支2027年接近1万亿美元"
+   },
+   "body": {
+    "en": "Moody's raised its 2026 forecast for Microsoft, Amazon, Meta, Alphabet, Oracle and CoreWeave to $785B, from $700B in March, and sees close to $1 trillion in 2027.",
+    "zh": "穆迪将微软、亚马逊、Meta、Alphabet、甲骨文和CoreWeave的2026年资本开支预测从3月的7,000亿美元上调至7,850亿美元，预计2027年接近1万亿美元。"
+   },
+   "src": "Moody's via DatacenterDynamics",
+   "url": "https://datacenterdynamics.com/en/news/moodys-hyperscaler-capex-forecasts-marked-up-by-85bn-to-close-in-on-1trn-by-2027/"
+  },
+  {
+   "sector": "grid",
+   "date": "2026-11-19",
+   "title": {
+    "en": "IEA: data-centre power could double by 2030",
+    "zh": "国际能源署：数据中心用电到2030年或翻倍"
+   },
+   "body": {
+    "en": "Data centres could use about 1,000 TWh a year by 2030. The world needs about 26 million km of new lines by 2035, and copper, transformers and cables are already short.",
+    "zh": "到2030年数据中心年用电或达约1万亿千瓦时。到2035年全球需新增约2,600万公里线路，铜、变压器和电缆已经短缺。"
+   },
+   "src": "IEA via Euronews",
+   "url": "https://www.euronews.com/2026/11/19/data-centre-energy-consumption-could-double-by-2030-straining-grids-iea-warns"
+  },
+  {
+   "sector": "space",
+   "date": "2026-12-21",
+   "title": {
+    "en": "2026: the year orbital compute got real",
+    "zh": "2026：轨道算力落地之年"
+   },
+   "body": {
+    "en": "Google's Suncatcher prototype reached orbit with four TPUs; Starcloud raised $420M this year and ran military workloads; Nvidia co-designed the Kyber Galaxy rack with SpaceX for Starmind satellites due in 2027.",
+    "zh": "谷歌Suncatcher原型携4颗TPU入轨；Starcloud今年融资4.2亿美元并运行军事任务；英伟达与SpaceX联合设计用于2027年Starmind卫星的Kyber Galaxy机架。"
+   },
+   "src": "Payload",
+   "url": "https://payloadspace.com/2026-wrapped-orbital-data-centers/"
+  },
+  {
+   "sector": "memory",
+   "date": "2026-02-10",
+   "title": {
+    "en": "Memory shortage: no relief until 2028",
+    "zh": "存储短缺：2028年前难缓解"
+   },
+   "body": {
+    "en": "DRAM prices rose 80-90% in one quarter. New fabs come online from 2027 (Micron Singapore, SK Hynix Cheongju) to 2030 (Micron New York).",
+    "zh": "DRAM价格一个季度上涨80-90%。新晶圆厂从2027年（美光新加坡、SK海力士清州）到2030年（美光纽约）陆续投产。"
+   },
+   "src": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/dram-shortage"
+  },
+  {
+   "sector": "network",
+   "date": "2026-05-12",
+   "title": {
+    "en": "Optics stocks lead 2026",
+    "zh": "光通信股领涨2026"
+   },
+   "body": {
+    "en": "Applied Optoelectronics was up 441% and Lumentum 166% for the year by 12 May; Coherent got a $2B investment from Nvidia.",
+    "zh": "截至5月12日Applied Optoelectronics年内上涨441%，Lumentum上涨166%；Coherent获英伟达20亿美元投资。"
+   },
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/news/optics-stock-dominated-2026-applied-190755501.html"
+  }
+ ],
+ "map": [
+  {
+   "lp": null,
+   "name": "Colossus 2",
+   "owner": "xAI",
+   "lat": 35.06,
+   "lon": -90.02,
+   "mw_now": 1246,
+   "mw_plan": 1776,
+   "year": 2027,
+   "type": "campus",
+   "note": {
+    "en": "Largest AI campus by current power",
+    "zh": "按当前功率计最大的AI园区"
+   },
+   "loc_approx": true,
+   "src": "Epoch AI",
+   "url": "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+   "date": "2026-12-22"
+  },
+  {
+   "lp": null,
+   "name": "New Carlisle",
+   "owner": "Anthropic + Amazon",
+   "lat": 41.7,
+   "lon": -86.5,
+   "mw_now": 1037,
+   "mw_plan": 1925,
+   "year": 2028,
+   "type": "campus",
+   "note": {
+    "en": "Amazon's Project Rainier site for Anthropic",
+    "zh": "亚马逊为Anthropic建设的园区"
+   },
+   "loc_approx": true,
+   "src": "Epoch AI",
+   "url": "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+   "date": "2026-12-22"
+  },
+  {
+   "lp": null,
+   "name": "Prometheus",
+   "owner": "Meta",
+   "lat": 40.08,
+   "lon": -82.8,
+   "mw_now": 833,
+   "mw_plan": null,
+   "year": null,
+   "type": "campus",
+   "note": {
+    "en": "Meta's first gigawatt-class cluster (Ohio)",
+    "zh": "Meta首个吉瓦级集群（俄亥俄）"
+   },
+   "loc_approx": true,
+   "src": "Epoch AI",
+   "url": "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+   "date": "2026-12-22"
+  },
+  {
+   "lp": "t",
+   "name": "Stargate Abilene",
+   "owner": "OpenAI + Oracle",
+   "lat": 32.45,
+   "lon": -99.73,
+   "mw_now": 824,
+   "mw_plan": null,
+   "year": null,
+   "type": "campus",
+   "note": {
+    "en": "First Stargate site (Texas)",
+    "zh": "首个Stargate园区（德州）"
+   },
+   "loc_approx": true,
+   "src": "Epoch AI",
+   "url": "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+   "date": "2026-12-22"
+  },
+  {
+   "lp": null,
+   "name": "Fairwater Atlanta",
+   "owner": "Microsoft",
+   "lat": 33.75,
+   "lon": -84.39,
+   "mw_now": 636,
+   "mw_plan": null,
+   "year": null,
+   "type": "campus",
+   "note": {
+    "en": "Microsoft AI campus (Georgia)",
+    "zh": "微软AI园区（佐治亚）"
+   },
+   "loc_approx": true,
+   "src": "Epoch AI",
+   "url": "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+   "date": "2026-12-22"
+  },
+  {
+   "lp": "l",
+   "name": "Fairwater Wisconsin",
+   "owner": "Microsoft",
+   "lat": 42.7,
+   "lon": -87.9,
+   "mw_now": null,
+   "mw_plan": 2347,
+   "year": 2030,
+   "type": "campus",
+   "note": {
+    "en": "Largest planned campus: 2.35 GW by 2030",
+    "zh": "规划中最大园区：2030年2.35吉瓦"
+   },
+   "loc_approx": true,
+   "src": "Epoch AI",
+   "url": "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+   "date": "2026-12-22"
+  },
+  {
+   "lp": null,
+   "name": "Hyperion",
+   "owner": "Meta",
+   "lat": 32.43,
+   "lon": -91.75,
+   "mw_now": null,
+   "mw_plan": 2064,
+   "year": 2029,
+   "type": "campus",
+   "note": {
+    "en": "Planned 2.06 GW by 2029 (Louisiana)",
+    "zh": "规划2029年2.06吉瓦（路易斯安那）"
+   },
+   "loc_approx": true,
+   "src": "Epoch AI",
+   "url": "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+   "date": "2026-12-22"
+  },
+  {
+   "lp": "b",
+   "name": "Stargate New Mexico",
+   "owner": "OpenAI",
+   "lat": 32.3,
+   "lon": -106.8,
+   "mw_now": null,
+   "mw_plan": 1750,
+   "year": 2028,
+   "type": "campus",
+   "note": {
+    "en": "Planned 1.75 GW by 2028",
+    "zh": "规划2028年1.75吉瓦"
+   },
+   "loc_approx": true,
+   "src": "Epoch AI",
+   "url": "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+   "date": "2026-12-22"
+  },
+  {
+   "lp": null,
+   "name": "Oklo Pike County",
+   "owner": "Oklo for Meta",
+   "lat": 39.07,
+   "lon": -83.0,
+   "mw_now": null,
+   "mw_plan": 1200,
+   "year": 2030,
+   "type": "power",
+   "note": {
+    "en": "Up to 1.2 GW of small reactors, as early as 2030",
+    "zh": "最多1.2吉瓦小型反应堆，最早2030年"
+   },
+   "loc_approx": true,
+   "src": "American Nuclear Society",
+   "url": "https://www.ans.org/news/2026-01-12/article-7666/meta-strikes-deals-with-vistra-oklo-terrapower/",
+   "date": "2026-01-12"
+  },
+  {
+   "lp": null,
+   "name": "Vistra uprates",
+   "owner": "Vistra for Meta (Perry, Davis-Besse, Beaver Valley)",
+   "lat": 41.2,
+   "lon": -81.6,
+   "mw_now": null,
+   "mw_plan": 433,
+   "year": 2032,
+   "type": "power",
+   "note": {
+    "en": "433 MW of nuclear uprates, early 2030s",
+    "zh": "433兆瓦核电增容，2030年代初"
+   },
+   "loc_approx": true,
+   "src": "American Nuclear Society",
+   "url": "https://www.ans.org/news/2026-01-12/article-7666/meta-strikes-deals-with-vistra-oklo-terrapower/",
+   "date": "2026-01-12"
+  },
+  {
+   "lp": null,
+   "name": "Starbase",
+   "owner": "SpaceX",
+   "lat": 25.99,
+   "lon": -97.15,
+   "mw_now": null,
+   "mw_plan": null,
+   "year": 2027,
+   "type": "space",
+   "note": {
+    "en": "Launch site; first Starmind compute satellites planned 2027",
+    "zh": "发射场；首批Starmind算力卫星计划2027年发射"
+   },
+   "loc_approx": true,
+   "src": "Payload",
+   "url": "https://payloadspace.com/2026-wrapped-orbital-data-centers/",
+   "date": "2026-12-21"
+  },
+  {
+   "lp": null,
+   "name": "Johor",
+   "owner": "Malaysia hub",
+   "lat": 1.49,
+   "lon": 103.74,
+   "mw_now": null,
+   "mw_plan": null,
+   "year": null,
+   "type": "hub",
+   "note": {
+    "en": "Southeast Asia's main data-center hub, near you (view: watch for AI campus news)",
+    "zh": "东南亚主要数据中心枢纽，离你很近（观点：关注AI园区消息）"
+   },
+   "loc_approx": true
+  }
+ ],
+ "charts": {
+  "capex": [
+   {
+    "label": "Amazon",
+    "value": 200,
+    "range": "~200",
+    "note": {
+     "en": "approaching $200B",
+     "zh": "接近2,000亿美元"
+    },
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/article/magnificent-7-earnings-rush-reveals-ai-spending-surge-with-hyperscaler-capex-set-to-reach-725-billion-in-2026-224901707.html",
+    "date": "2026"
+   },
+   {
+    "label": "Microsoft",
+    "value": 190,
+    "range": "~190",
+    "note": {
+     "en": "calendar 2026",
+     "zh": "2026自然年"
+    },
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/article/magnificent-7-earnings-rush-reveals-ai-spending-surge-with-hyperscaler-capex-set-to-reach-725-billion-in-2026-224901707.html",
+    "date": "2026"
+   },
+   {
+    "label": "Alphabet",
+    "value": 185,
+    "range": "180-190",
+    "note": {
+     "en": "2027 to rise significantly",
+     "zh": "2027年将显著增加"
+    },
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/article/magnificent-7-earnings-rush-reveals-ai-spending-surge-with-hyperscaler-capex-set-to-reach-725-billion-in-2026-224901707.html",
+    "date": "2026"
+   },
+   {
+    "label": "Meta",
+    "value": 135,
+    "range": "125-145",
+    "note": {
+     "en": "raised $10B",
+     "zh": "上调100亿美元"
+    },
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/article/magnificent-7-earnings-rush-reveals-ai-spending-surge-with-hyperscaler-capex-set-to-reach-725-billion-in-2026-224901707.html",
+    "date": "2026"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "en": "First edition: today's scores are the baseline for the trend lines.",
+   "zh": "创刊版：今天的评分是趋势线的基准。"
+  }
+ ],
+ "watch": [
+  {
+   "en": "GE Vernova Q4 results on 27 Jan: does backlog top $200B?",
+   "zh": "1月27日GE Vernova第四季度业绩：储备订单能否突破2,000亿美元？"
+  },
+  {
+   "en": "Nvidia board probe outcome and China shipment rules",
+   "zh": "英伟达董事会调查结果与对华出货规定"
+  },
+  {
+   "en": "PJM capacity auction results and summer-2027 outage warnings",
+   "zh": "PJM容量拍卖结果与2027年夏季限电警告"
+  },
+  {
+   "en": "Neocloud financing: IREN's unfunded capex, Nscale's paused campus",
+   "zh": "新型云融资：IREN未落实资本开支、Nscale暂停园区"
+  },
+  {
+   "en": "Late-January hyperscaler earnings: 2027 capex guidance",
+   "zh": "1月下旬云厂商财报：2027年资本开支指引"
+  },
+  {
+   "en": "Starcloud-2 launch on an early-2027 SpaceX rideshare",
+   "zh": "Starcloud-2搭乘2027年初SpaceX拼车发射"
+  }
+ ],
+ "open_questions": [
+  {
+   "en": "Latest 2026 returns for Vertiv, Lumentum, Coherent and the grid names were not found in a dated December source",
+   "zh": "未在12月的可靠来源中找到Vertiv、Lumentum、Coherent及电网股的最新2026年涨幅"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Moody's via DatacenterDynamics",
+   "url": "https://datacenterdynamics.com/en/news/moodys-hyperscaler-capex-forecasts-marked-up-by-85bn-to-close-in-on-1trn-by-2027/",
+   "date": "2026"
+  },
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/magnificent-7-earnings-rush-reveals-ai-spending-surge-with-hyperscaler-capex-set-to-reach-725-billion-in-2026-224901707.html",
+   "date": "2026"
+  },
+  {
+   "name": "DatacenterDynamics",
+   "url": "https://www.datacenterdynamics.com/en/news/ge-vernova-order-backlog-hits-197bn-as-data-center-demand-drives-gas-turbine-sales/",
+   "date": "2026-11-02"
+  },
+  {
+   "name": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/12/21/ai-power-stocks-are-roaring-back-ge-vernova-is-still-30-off-its-high/",
+   "date": "2026-12-21"
+  },
+  {
+   "name": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-median-ai-power-stock-down-20-in-2026-chips-down-5-3/",
+   "date": "2026-12-04"
+  },
+  {
+   "name": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-28-ai-stocks-ranked-for-2026-dell-172-oracle-down-49/",
+   "date": "2026-12-10"
+  },
+  {
+   "name": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/12/11/coreweave-nebius-and-iren-which-ai-cloud-stock-is-most-vulnerable-to-the-financing-crunch/",
+   "date": "2026-12-11"
+  },
+  {
+   "name": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/neocloud-stocks-emerge-from-bloodbath-in-december-have-ai-cloud-fears-eased/cN54ponR9rl",
+   "date": "2026-12-04"
+  },
+  {
+   "name": "Epoch AI",
+   "url": "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+   "date": "2026-12-22"
+  },
+  {
+   "name": "IEA via Euronews",
+   "url": "https://www.euronews.com/2026/11/19/data-centre-energy-consumption-could-double-by-2030-straining-grids-iea-warns",
+   "date": "2026-11-19"
+  },
+  {
+   "name": "Motley Fool",
+   "url": "https://fool.com/investing/2026/11/03/microsoft-and-oracle-cant-cool-ai-data-centers-wit",
+   "date": "2026-11-03"
+  },
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/news/optics-stock-dominated-2026-applied-190755501.html",
+   "date": "2026-05-12"
+  },
+  {
+   "name": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/dram-shortage",
+   "date": "2026-02-10"
+  },
+  {
+   "name": "Payload",
+   "url": "https://payloadspace.com/2026-wrapped-orbital-data-centers/",
+   "date": "2026-12-21"
+  },
+  {
+   "name": "American Nuclear Society",
+   "url": "https://www.ans.org/news/2026-01-12/article-7666/meta-strikes-deals-with-vistra-oklo-terrapower/",
+   "date": "2026-01-12"
+  },
+  {
+   "name": "stockanalysis.com",
+   "url": "https://stockanalysis.com/news/nvidia-closes-below-pre-huang-return-price/",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "TipRanks",
+   "url": "https://www.tipranks.com/news/ai-power-stocks-rally-hard-as-jensen-huangs-nvidia-return-sparks-energy-rally",
+   "date": "2026-11-23"
+  },
+  {
+   "name": "Insider Monkey",
+   "url": "https://www.insidermonkey.com/blog/10-best-performing-data-center-stocks-so-far-in-2026-1766268/",
+   "date": "2026-08-19"
+  },
+  {
+   "name": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/rocket-lab-stock-are-gigawatt-space-solar-arrays-enough-to-offset-neutron-jitters/cZTcOhjRIRw",
+   "date": "2026-03-05"
+  },
+  {
+   "name": "Motley Fool",
+   "url": "https://www.fool.com/investing/2026/06/19/4-ai-space-stocks-to-load-up-on-while-spacex-gets/",
+   "date": "2026-06-19"
+  },
+  {
+   "name": "Data Center Frontier",
+   "url": "https://www.datacenterfrontier.com/machine-learning/article/55357689/vertivs-ai-infrastructure-surge-record-orders-liquid-cooling-expansion-and-grid-scale-power-reshape-data-center-growth",
+   "date": "2026-02-16"
+  }
+ ]
+}
