@@ -145,7 +145,9 @@ src:["Source","来源"],read:["Read the source","阅读原文"],view:["view","�
 oneP:["Lines build up as daily editions are added.","每日新增版本后走势线会逐渐成形。"],fact:["Key fact","关键事实"],role:["Role","角色"],
 Heating:["Heating","升温"],Steady:["Steady","平稳"],Cooling:["Cooling","降温"],
 Leader:["Leader","龙头"],Growing:["Growing","成长"],"Potential boom":["Potential boom","潜力爆发"],Watch:["Watch","观察"],Risk:["Risk","风险"],
-asof:["as of","截至"],quotes:["Quotes and charts","行情与图表"],ext:["Opens in your browser: these sites don't allow showing inside the app.","在浏览器中打开：这些网站不允许在应用内显示。"],priv:["Private company: no stock quote.","非上市公司：无股票行情。"],noYtd:["No dated 2026 return found","未找到注明日期的2026年涨跌幅"],
+asof:["as of","截至"],quotes:["Quotes and charts","行情与图表"],ext:["Opens in your browser: these sites don't allow showing inside the app.","在浏览器中打开：这些网站不允许在应用内显示。"],priv:["Private company: no stock quote.","非上市公司：无股票行情。"],wb:["Weekly brief","每周简报"],wbOpen:["Read this week's brief","阅读本周简报"],wbIntel:["Full weekly brief in Intel Daily","在 Intel Daily 查看完整周报"],wbSoon:["The weekly brief arrives with Sunday's update.","每周简报将随周日更新推出。"],
+weekOf:["Week of","周"],price:["Price","股价"],wk:["Week","本周"],st:["Short term","短期"],lt:["Long term","长期"],newsW:["This week's news","本周新闻"],an:["Analysts","分析师"],myv:["Claude's view","Claude观点"],fund:["Fundamentals","基本面"],cat:["Coming up","近期事件"],
+Bullish:["Bullish","看涨"],Neutral:["Neutral","中性"],Bearish:["Bearish","看跌"],openApp:["Open in browser","在浏览器打开"],tgt:["Avg target","平均目标价"],noYtd:["No dated 2026 return found","未找到注明日期的2026年涨跌幅"],
 foot:["Research only, not financial advice. Built from public sources; scores are Claude's view.","仅供研究，不构成投资建议。基于公开来源；评分为Claude观点。"]
 };
 function u(k){var v=UI[k];return v?(LANG==='zh'?v[1]:v[0]):k}
@@ -297,7 +299,29 @@ function showCo(tk){var c=D.companies.filter(function(x){return x.t===tk})[0];if
  '<div style="margin:10px 0">'+stChip(c.stance)+' <span class="chip" style="background:var(--card2)">'+u('score')+' '+c.score+'</span> <span class="view">'+u('view')+'</span></div>'+
  '<div class="box" style="--c:'+col(c.sector)+'"><b>'+u('role')+'</b>'+esc(t(c.role))+'</div><div class="box" style="--c:#7dd3fc;margin-top:8px"><b>'+u('fact')+(c.fact_view?' <span class="view">'+u('view')+'</span>':'')+'</b>'+esc(t(c.fact))+'<div>'+srcLine(c)+'</div></div>'+
  '<div class="box" style="--c:var(--up);margin-top:8px"><b>'+u('ytd')+'</b>'+(c.ytd!=null?ytdTxt(c)+' <span class="tiny">'+u('asof')+' '+esc(c.ytd_src.date)+'</span><div>'+srcLine(c.ytd_src)+'</div>':'<span class="tiny">'+u('noYtd')+'</span>')+'</div>'+
- quoteBox(c)+(hist?'<div class="tiny" style="margin-top:8px">'+u('score')+': '+esc(hist)+'</div>':''))}
+ quoteBox(c)+briefBox(c)+(hist?'<div class="tiny" style="margin-top:8px">'+u('score')+': '+esc(hist)+'</div>':''))}
+function briefBox(c){var il=(D.intel_links||{})[c.t],br=(D.briefs||{})[c.t];
+ var h='<div style="margin-top:12px"><b class="small">📑 '+u('wb')+'</b>';
+ if(il)h+='<div class="qbtns"><button class="qbtn" style="background:var(--compute);color:#fff;border:0" data-intel="'+esc(il)+'">'+u('wbIntel')+'</button></div>';
+ else if(br)h+='<div class="qbtns"><button class="qbtn" style="background:var(--c,#2563eb);color:#fff;border:0" data-brief="'+esc(c.t)+'">'+u('wbOpen')+' ('+esc(br.week_of)+')</button></div>';
+ else h+='<div class="tiny">'+u('wbSoon')+'</div>';
+ return h+'</div>'}
+function vchip(v){var m={Bullish:['#dcfce7','#15803d'],Neutral:['#e2e8f0','#334155'],Bearish:['#fee2e2','#b91c1c']}[v]||['#e2e8f0','#334155'];return '<span class="chip" style="background:'+m[0]+';color:'+m[1]+'">'+u(v)+'</span>'}
+function zhOr(en,zh){return LANG==='zh'&&zh?zh:en}
+function renderBrief(b){var z=b.zh||{},n=function(x){return x==null?'—':x};
+ var pc=b.week_change_pct;var h='<div class="tiny" style="padding-right:40px">'+u('weekOf')+' '+esc(b.week_of)+'</div><div class="tk" style="font-size:20px">'+esc(b.ticker)+'</div>';
+ h+='<div class="kpis" style="margin:10px 0"><div class="kpi" style="--c:var(--compute)"><div class="l">'+u('price')+' · '+esc(n(b.price_date))+'</div><div class="v">$'+esc(n(b.price))+'</div></div><div class="kpi" style="--c:'+(pc>=0?'var(--up)':'var(--dn)')+'"><div class="l">'+u('wk')+'</div><div class="v">'+(pc==null?'—':(pc>0?'+':'')+pc+'%')+'</div><div class="n">YTD '+(b.ytd_pct==null?'—':b.ytd_pct+'%')+'</div></div></div>';
+ h+='<div class="hl" style="font-size:16px">'+esc(zhOr(b.headline,z.headline))+'</div><div class="small">'+esc(zhOr(b.tldr,z.tldr))+'</div>';
+ h+='<div class="two" style="margin-top:10px"><div class="box" style="--c:var(--compute)"><b>'+u('st')+' '+vchip(b.short_term.view)+'</b>'+esc(zhOr(b.short_term.text,z.short_term_text))+'</div><div class="box" style="--c:var(--datacenter)"><b>'+u('lt')+' '+vchip(b.long_term.view)+'</b>'+esc(zhOr(b.long_term.text,z.long_term_text))+'</div></div>';
+ h+='<h3>📰 '+u('newsW')+'</h3>'+(b.news||[]).map(function(x,i){var zx=(z.news||[])[i]||{};var pts=LANG==='zh'&&zx.points?zx.points:(x.points||[]);var col={up:'var(--up)',down:'var(--dn)',am:'var(--warn)',neu:'var(--tx3)'}[x.tone]||'var(--tx3)';
+  return '<details style="border-bottom:1px solid var(--line);padding:8px 0"><summary style="cursor:pointer"><span class="dot" style="--c:'+col+'"></span><span class="chip" style="background:var(--card2)">'+esc(zhOr(x.tag,zx.tag))+'</span> <b class="small">'+esc(zhOr(x.title,zx.title))+'</b></summary><div class="small" style="margin-top:6px">'+esc(zhOr(x.text,zx.text))+'</div>'+(x.detail?'<div class="small muted">'+esc(zhOr(x.detail,zx.detail))+'</div>':'')+(pts.length?'<ul class="clean small">'+pts.map(function(p){return '<li>'+esc(p)+'</li>'}).join('')+'</ul>':'')+'<div class="tiny">'+(x.url?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.source)+' ↗</a>':esc(x.source))+'</div></details>'}).join('');
+ var a=b.analysts||{};if(a.consensus_target!=null||a.note){h+='<h3>🎯 '+u('an')+'</h3><div class="small">'+u('tgt')+': $'+esc(n(a.consensus_target))+(a.low!=null?' ($'+esc(a.low)+' – $'+esc(a.high)+')':'')+'</div><div class="small muted">'+esc(zhOr(a.note,z.analyst_note))+'</div>'}
+ if(a.my_view){var mv=z.my_view||{};h+='<div class="box" style="--c:#7c3aed;margin-top:8px"><b>'+u('myv')+' <span class="view">'+u('view')+'</span></b>'+esc(zhOr(a.my_view.text,mv.text))+'</div>'}
+ if((b.fundamentals||[]).length){h+='<h3>📊 '+u('fund')+' <span class="tiny">'+esc(zhOr(b.fundamentals_period,z.fundamentals_period))+'</span></h3><table>'+b.fundamentals.map(function(r,i){return '<tr><td class="small">'+esc(zhOr(r[0],(z.fundamentals_labels||[])[i]))+'</td><td class="small"><b>'+esc(r[1])+'</b></td><td>'+vchip(r[2])+'</td></tr>'}).join('')+'</table>'}
+ if((b.catalysts||[]).length){h+='<h3>📅 '+u('cat')+'</h3><ul class="clean small">'+b.catalysts.map(function(r,i){var zr=(z.catalysts||[])[i]||[];return '<li><b>'+esc(zhOr(r[0],zr[0]))+'</b> · '+esc(zhOr(r[1],zr[1]))+'</li>'}).join('')+'</ul>'}
+ return h+'<div class="tiny" style="margin-top:8px">'+u('sources')+': '+esc(b.sources||'')+'</div>'}
+function showBrief(tk){fetch(PREFIX+'data/briefs/'+encodeURIComponent(tk)+'.json').then(function(r){return r.json()}).then(function(b){openM(renderBrief(b))}).catch(function(){openM('<div style="padding-right:40px">'+u('wbSoon')+'</div>')})}
+function showIntel(url){openM('<div style="padding-right:40px" class="small"><b>'+u('wbIntel')+'</b> · <a href="'+esc(url)+'" target="_blank" rel="noopener">'+u('openApp')+' ↗</a></div><iframe src="'+esc(url)+'" style="width:100%;height:70vh;border:0;border-radius:12px;margin-top:8px;background:#fff" title="Intel Daily"></iframe>')}
 function quoteBox(c){if(!c.q)return '<div class="tiny" style="margin-top:10px">'+u('priv')+'</div>';
  var y='https://finance.yahoo.com/quote/'+encodeURIComponent(c.q.y),g='https://www.google.com/finance/quote/'+encodeURIComponent(c.q.g).replace('%3A',':');
  return '<div style="margin-top:12px"><b class="small">📈 '+u('quotes')+'</b><div class="qbtns"><a class="qbtn yq" href="'+esc(y)+'" target="_blank" rel="noopener">Yahoo Finance ↗</a><a class="qbtn gq" href="'+esc(g)+'" target="_blank" rel="noopener">Google Finance ↗</a></div><div class="tiny">'+u('ext')+'</div></div>'}
@@ -314,7 +338,7 @@ function setTheme(th){THEME=th;P=PAL[th];document.documentElement.setAttribute('
 document.getElementById('theme').onclick=function(){setTheme(THEME==='light'?'dark':'light')};
 document.getElementById('lang').onclick=function(){LANG=LANG==='zh'?'en':'zh';localStorage.setItem('aiinfra-lang',LANG);renderAll()};
 document.querySelectorAll('nav button').forEach(function(b){b.onclick=function(){show(b.dataset.tab)}});
-document.getElementById('modal').onclick=function(e){if(e.target.id==='modal'||e.target.classList.contains('x'))closeM()};
+document.getElementById('modal').onclick=function(e){if(e.target.id==='modal'||e.target.classList.contains('x')){closeM();return}var b=e.target.closest('[data-brief],[data-intel]');if(!b)return;if(b.dataset.brief)showBrief(b.dataset.brief);else showIntel(b.dataset.intel)};
 document.querySelector('main').addEventListener('click',function(e){var el=e.target.closest('[data-sec],[data-pick],[data-co],[data-news],[data-bf],[data-mm],[data-pt],[data-ed]');if(!el)return;var d=el.dataset;
  if(d.pick){curSec=d.pick;localStorage.setItem('aiinfra-sec',curSec);rSectors();return}
  if(d.sec){curSec=d.sec;localStorage.setItem('aiinfra-sec',curSec);show('sectors');return}

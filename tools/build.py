@@ -34,6 +34,20 @@ hist={'editions':[],'scores':{}}
 for e in eds:
     hist['editions'].append({'id':e['id'],'date':e['date'],'headline':e['headline'],'m':{s['id']:s['momentum'] for s in e['sectors']}})
     for c in e['companies']: hist['scores'].setdefault(c['t'],[]).append([e['date'],c['score']])
+# --- weekly briefs: newest file per company; Intel Daily links ---
+INTEL='https://yct4792-cpu.github.io/intel-daily/'
+LINKED={t:INTEL+'co/'+t+'.html' for t in 'NVDA AMD GOOGL SPCX MSFT AVGO META ORCL MRVL CRWV AMZN TSM ASML SNDK MU ARM'.split()}
+LINKED['INTC']=INTEL
+briefs={}
+bdir=os.path.join(DOCS,'data','briefs')
+if os.path.isdir(bdir): shutil.rmtree(bdir)
+os.makedirs(bdir,exist_ok=True)
+for c in latest['companies']:
+    fs=sorted(glob.glob(os.path.join(ROOT,'briefs',c['t'],'????-??-??.json')))
+    if fs:
+        b=json.load(open(fs[-1])); shutil.copy(fs[-1],os.path.join(bdir,c['t']+'.json'))
+        briefs[c['t']]={'week_of':b.get('week_of'),'price':b.get('price'),'week':b.get('week_change_pct')}
+latest=dict(latest,briefs=briefs,intel_links={t:u for t,u in LINKED.items() if any(c['t']==t for c in latest['companies'])})
 # --- write site ---
 os.makedirs(os.path.join(DOCS,'data','editions'),exist_ok=True)
 for f,e in zip(files,eds): shutil.copy(f,os.path.join(DOCS,'data','editions',e['id']+'.json'))
@@ -59,4 +73,4 @@ for name in ('index.html','sw.js','manifest.json','icon-180.png','icon-192.png',
     shutil.copy(os.path.join(DOCS,name),os.path.join(ROOT,name))
 if os.path.isdir(os.path.join(ROOT,'data')): shutil.rmtree(os.path.join(ROOT,'data'))
 shutil.copytree(os.path.join(DOCS,'data'),os.path.join(ROOT,'data'))
-print(f"built {latest['id']}: {len(latest['sectors'])} sectors, {len(latest['companies'])} companies, {len(latest['news'])} news, {len(latest['map'])} map points, {len(eds)} editions")
+print(f"built {latest['id']}: {len(briefs)} briefs, {len(latest['intel_links'])} Intel Daily links, {len(latest['sectors'])} sectors, {len(latest['companies'])} companies, {len(latest['news'])} news, {len(latest['map'])} map points, {len(eds)} editions")
