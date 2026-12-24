@@ -1,0 +1,11 @@
+name: data-source test
+on:
+  push:
+    branches: [actions-test]
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/fetch_test.py
